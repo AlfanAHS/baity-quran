@@ -1,0 +1,1188 @@
+<!DOCTYPE html>
+<html class="wide wow-animation" lang="en">
+  <head>
+    <title>Programs - Baity Quraniy</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <link rel="icon" href="images/favicon.png" type="image/x-icon">
+    <link rel="stylesheet" type="text/css" href="//fonts.googleapis.com/css?family=Poppins:300,300i,400,500,600,700,800,900,900i%7CRoboto:400%7CRubik:100,400,700">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/fonts.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/program.css">
+    <!-- Tambahkan AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- New CSS for additional sections -->
+    <style>
+      /* New Styles for Baity Programs Sections */
+      .baity-programs-hero {
+        background: linear-gradient(135deg, #8e44ad 0%, #3498db 100%);
+        color: white;
+        padding: 120px 0 80px;
+        position: relative;
+        overflow: hidden;
+        text-align: center;
+      }
+      
+      .baity-programs-hero h1 {
+        font-size: 3rem;
+        margin-bottom: 20px;
+      }
+      
+      .baity-programs-hero p {
+        font-size: 1.2rem;
+        max-width: 700px;
+        margin: 0 auto 30px;
+      }
+      
+      .baity-programs-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 30px;
+        margin: 50px auto;
+      }
+      
+      .baity-program-card {
+        background: white;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+      
+      .baity-program-icon {
+        background: linear-gradient(135deg, #8e44ad 0%, #3498db 100%);
+        color: white;
+        font-size: 2.5rem;
+        padding: 30px;
+        text-align: center;
+      }
+      
+      .baity-program-content {
+        padding: 25px;
+      }
+      
+      .baity-program-content h3 {
+        font-size: 1.5rem;
+        color: #8e44ad;
+        margin-bottom: 15px;
+      }
+      
+      .baity-schedule-timeline {
+        max-width: 800px;
+        margin: 50px auto;
+        position: relative;
+      }
+      
+      .baity-schedule-timeline::before {
+        content: '';
+        position: absolute;
+        left: 100px;
+        top: 0;
+        bottom: 0;
+        width: 4px;
+        background: #8e44ad;
+      }
+      
+      .baity-timeline-item {
+        display: flex;
+        margin-bottom: 30px;
+      }
+      
+      .baity-timeline-time {
+        width: 100px;
+        flex-shrink: 0;
+        font-weight: 500;
+        color: #8e44ad;
+        padding-right: 20px;
+        text-align: right;
+      }
+      
+      .baity-timeline-content {
+        background: white;
+        border: 1px solid #eee;
+        border-radius: 10px;
+        padding: 20px;
+        flex-grow: 1;
+        box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+        margin-left: 20px;
+      }
+      
+      .baity-age-tabs {
+        max-width: 1000px;
+        margin: 50px auto;
+      }
+      
+      .baity-tabs-header {
+        display: flex;
+        border-bottom: 1px solid #eee;
+      }
+      
+      .baity-tab-button {
+        flex: 1;
+        text-align: center;
+        padding: 15px;
+        cursor: pointer;
+      }
+      
+      .baity-tab-button.active {
+        color: #8e44ad;
+        font-weight: 600;
+        border-bottom: 3px solid #8e44ad;
+      }
+      
+      .baity-tab-content {
+        display: none;
+        padding: 30px;
+      }
+      
+      .baity-tab-content.active {
+        display: block;
+      }
+      
+      .baity-age-content {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 30px;
+      }
+      
+      .baity-age-image {
+        flex: 1;
+        min-width: 300px;
+      }
+      
+      .baity-age-image img {
+        width: 100%;
+        border-radius: 10px;
+      }
+      
+      .baity-age-details {
+        flex: 1;
+        min-width: 300px;
+      }
+      
+      .baity-registration-section {
+        background: linear-gradient(135deg, #8e44ad 0%, #3498db 100%);
+        color: white;
+        padding: 60px 0;
+        text-align: center;
+      }
+      
+      /* Existing styles remain unchanged */
+      .ie-panel{display: none;background: #212121;padding: 10px 0;box-shadow: 3px 3px 5px 0 rgba(0,0,0,.3);clear: both;text-align:center;position: relative;z-index: 1;} 
+      html.ie-10 .ie-panel, html.lt-ie-10 .ie-panel {display: block;}
+    </style>
+  </head>
+  <body>
+    <!-- Existing header and hero sections remain unchanged -->
+    <div class="ie-panel"><a href="http://windows.microsoft.com/en-US/internet-explorer/"><img src="images/ie8-panel/warning_bar_0000_us.jpg" height="42" width="820" alt="You are using an outdated browser. For a faster, safer browsing experience, upgrade for free today."></a></div>
+    <div class="preloader">
+      <div class="preloader-body">
+        <div class="cssload-container">
+          <div class="cssload-speeding-wheel"></div>
+        </div>
+        <p>Loading...</p>
+      </div>
+    </div>
+    <div class="page">
+      <!-- Page Header-->
+      <header class="baity-custom-header">
+        <div class="baity-header-container">
+          <!-- Logo -->
+          <div class="baity-header-logo">
+            <a href="index.html">
+              <img
+                src="images/Logo Albina Indonesia Minimalis.png"
+                alt="Baity Indonesia"
+                width="180"
+              />
+            </a>
+          </div>
+
+          <!-- Desktop Navigation -->
+          <nav class="baity-desktop-nav">
+            <ul class="baity-nav-list">
+              <li class="baity-nav-item">
+                <a href="index.html" class="baity-nav-link">Home</a>
+              </li>
+              <li class="baity-nav-item">
+                <a href="about-us.html" class="baity-nav-link">About Us</a>
+              </li>
+              <li class="baity-nav-item">
+                <a href="typography.html" class="baity-nav-link">Programs</a>
+              </li>
+              <li class="baity-nav-item">
+                <a href="contacts.html" class="baity-nav-link">Contact</a>
+              </li>
+            </ul>
+          </nav>
+
+          <!-- Mobile Menu Toggle -->
+          <div class="baity-mobile-menu-toggle" id="mobileMenuToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+
+          <!-- Mobile Navigation (includes Daftar button) -->
+          <nav class="baity-mobile-nav" id="mobileNav">
+            <ul class="baity-mobile-nav-list">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about-us.html">About Us</a></li>
+              <li><a href="typography.html">Programs</a></li>
+              <li><a href="contacts.html">Contact</a></li>
+              <li class="baity-mobile-register-btn">
+                <a href="register.html">Daftar</a>
+              </li>
+            </ul>
+          </nav>
+
+          <!-- Desktop Register Button -->
+          <div class="baity-desktop-register-btn">
+            <a href="register.html" class="baity-register-btn">Daftar</a>
+          </div>
+        </div>
+      </header>
+
+      <!-- Modern Hero Section -->
+      <section class="baity-hero-section">
+        <div class="container">
+          <div class="baity-hero-content">
+            <div class="baity-hero-text">
+              <h1 class="baity-hero-title" data-aos="fade-up" data-aos-delay="100">Baity Preschool Pendidikan Tingkat <span class="highlight">PAUD & TKB</span></h1>
+              <p class="baity-hero-subtitle" data-aos="fade-up" data-aos-delay="200">PAUD (Pendidikan Anak Usia Dini) menjadi fondasi penting untuk perkembangan anak dari segi kognitif, sosial, emosional, dan motorik serta mempersiapkan diri untuk pendidikan formal selanjutnya.</p>
+              <div class="baity-hero-cta" data-aos="fade-up" data-aos-delay="300">
+                <a href="#program-unggulan" class="baity-hero-btn baity-btn-primary">Program Unggulan</a>
+                <a href="#kontak" class="baity-hero-btn baity-btn-outline">Hubungi Kami</a>
+              </div>
+              <div class="baity-hero-stats" data-aos="fade-up" data-aos-delay="400">
+                <div class="baity-stat-item">
+                  <div class="baity-stat-number" data-count="15">0</div>
+                  <div class="baity-stat-label">Tahun Pengalaman</div>
+                </div>
+                <div class="baity-stat-item">
+                  <div class="baity-stat-number" data-count="500">0</div>
+                  <div class="baity-stat-label">Siswa</div>
+                </div>
+                <div class="baity-stat-item">
+                  <div class="baity-stat-number" data-count="98">0</div>
+                  <div class="baity-stat-label">% Kepuasan</div>
+                </div>
+              </div>
+            </div>
+            <div class="baity-hero-image" data-aos="fade-left">
+              <img src="images/baity-preschool-about.png" alt="Baity Preschool" class="img-fluid baity-floating">
+              <div class="baity-shape baity-shape-1"></div>
+              <div class="baity-shape baity-shape-2"></div>
+            </div>
+          </div>
+        </div>
+        <div class="baity-hero-wave">
+          <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+            <path d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,52.47V0Z" opacity=".25" fill="#f8f9fa"></path>
+            <path d="M0,0V15.81C13,36.92,27.64,56.86,47.69,72.05,99.41,111.27,165,111,224.58,91.58c31.15-10.15,60.09-26.07,89.67-39.8,40.92-19,84.73-46,130.83-49.67,36.26-2.85,70.9,9.42,98.6,31.56,31.77,25.39,62.32,62,103.63,73,40.44,10.79,81.35-6.69,119.13-24.28s75.16-39,116.92-43.05c59.73-5.85,113.28,22.88,168.9,38.84,30.2,8.66,59,6.17,87.09-7.5,22.43-10.89,48-26.93,60.65-49.24V0Z" fill="#f8f9fa"></path>
+          </svg>
+        </div>
+      </section>
+
+      <!-- New Programs Hero Section -->
+      <section class="baity-programs-hero" id="programs">
+        <div class="container">
+          <h1 data-aos="fade-up">Program Pendidikan</h1>
+          <p data-aos="fade-up" data-aos-delay="100">Kurikulum terpadu untuk membentuk generasi Qurani yang bersanad</p>
+        </div>
+      </section>
+
+      <!-- New Main Programs Section -->
+      <section class="section section-xl" id="main-programs">
+        <div class="container">
+          <div class="section-header" data-aos="fade-up">
+            <h2 class="section-title">Program Unggulan</h2>
+            <p class="section-subtitle">4 Pilar utama kurikulum Baity Quraniy</p>
+          </div>
+
+          <div class="baity-programs-grid">
+            <!-- Tilawah Program -->
+            <div class="baity-program-card" data-aos="fade-up" data-aos-delay="100">
+              <div class="baity-program-icon">
+                <i class="fas fa-book-quran"></i>
+              </div>
+              <div class="baity-program-content">
+                <h3>Tilawah (30%)</h3>
+                <p>Pembelajaran bacaan Al-Qur'an dengan tajwid yang benar melalui sanad yang bersambung hingga Rasulullah ﷺ</p>
+                <ul class="baity-program-features">
+                  <li><i class="fas fa-check"></i> Sanad Al-Qur'an yang shahih</li>
+                  <li><i class="fas fa-check"></i> Penguasaan tajwid praktis</li>
+                  <li><i class="fas fa-check"></i> Metode tartil yang benar</li>
+                </ul>
+              </div>
+            </div>
+            
+            <!-- Tadabbur Program -->
+            <div class="baity-program-card" data-aos="fade-up" data-aos-delay="200">
+              <div class="baity-program-icon">
+                <i class="fas fa-brain"></i>
+              </div>
+              <div class="baity-program-content">
+                <h3>Tadabbur (30%)</h3>
+                <p>Memahami makna dan pengamalan ayat-ayat Al-Qur'an dalam kehidupan sehari-hari</p>
+                <ul class="baity-program-features">
+                  <li><i class="fas fa-check"></i> Pemahaman tafsir ayat</li>
+                  <li><i class="fas fa-check"></i> Aplikasi dalam kehidupan</li>
+                  <li><i class="fas fa-check"></i> Konsep hidup Qurani</li>
+                </ul>
+              </div>
+            </div>
+            
+            <!-- Amali/PKN Program -->
+            <div class="baity-program-card" data-aos="fade-up" data-aos-delay="300">
+              <div class="baity-program-icon">
+                <i class="fas fa-hands"></i>
+              </div>
+              <div class="baity-program-content">
+                <h3>Amali/PKN (30%)</h3>
+                <p>Pendidikan Karakter Nabawiyah yang mencakup 40 pilar karakter mulia</p>
+                <ul class="baity-program-features">
+                  <li><i class="fas fa-check"></i> 40 Pilar Karakter Nabawiyah</li>
+                  <li><i class="fas fa-check"></i> Akhlak mulia Rasulullah ﷺ</li>
+                  <li><i class="fas fa-check"></i> Praktik sehari-hari</li>
+                </ul>
+              </div>
+            </div>
+            
+            <!-- Sains Program -->
+            <div class="baity-program-card" data-aos="fade-up" data-aos-delay="400">
+              <div class="baity-program-icon">
+                <i class="fas fa-flask"></i>
+              </div>
+              <div class="baity-program-content">
+                <h3>Sains (10%)</h3>
+                <p>Pembelajaran sains yang terintegrasi dengan nilai-nilai Islam</p>
+                <ul class="baity-program-features">
+                  <li><i class="fas fa-check"></i> Sains dalam Al-Qur'an</li>
+                  <li><i class="fas fa-check"></i> Eksperimen sederhana</li>
+                  <li><i class="fas fa-check"></i> Konsep Islami</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- New Daily Schedule Section -->
+      <section class="section section-xl bg-gray-100" id="daily-schedule">
+        <div class="container">
+          <div class="section-header" data-aos="fade-up">
+            <h2 class="section-title">Jadwal Harian</h2>
+            <p class="section-subtitle">Aktivitas pembelajaran Senin-Jumat (08.00-12.00 WIB)</p>
+          </div>
+
+          <div class="baity-schedule-timeline" data-aos="fade-up">
+            <div class="baity-timeline-item">
+              <div class="baity-timeline-time">08.00 - 08.30</div>
+              <div class="baity-timeline-content">
+                <h3>Pembukaan & Muraja'ah</h3>
+                <p>Muroja'ah hafalan dan doa pagi</p>
+              </div>
+            </div>
+            
+            <div class="baity-timeline-item">
+              <div class="baity-timeline-time">08.30 - 09.30</div>
+              <div class="baity-timeline-content">
+                <h3>Tilawah & Tajwid</h3>
+                <p>Pembelajaran bacaan Al-Qur'an dengan metode tartil</p>
+              </div>
+            </div>
+            
+            <div class="baity-timeline-item">
+              <div class="baity-timeline-time">09.30 - 10.00</div>
+              <div class="baity-timeline-content">
+                <h3>Istirahat & Snack</h3>
+                <p>Waktu istirahat dengan adab Islami</p>
+              </div>
+            </div>
+            
+            <div class="baity-timeline-item">
+              <div class="baity-timeline-time">10.00 - 11.00</div>
+              <div class="baity-timeline-content">
+                <h3>Tadabbur & PKN</h3>
+                <p>Pemahaman ayat dan pembentukan karakter</p>
+              </div>
+            </div>
+            
+            <div class="baity-timeline-item">
+              <div class="baity-timeline-time">11.00 - 12.00</div>
+              <div class="baity-timeline-content">
+                <h3>Sains & Aktivitas Khusus</h3>
+                <p>Pembelajaran sains atau pengembangan bakat</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- New Age-Specific Programs Section -->
+      <section class="section section-xl" id="age-programs">
+        <div class="container">
+          <div class="section-header" data-aos="fade-up">
+            <h2 class="section-title">Program Berdasarkan Usia</h2>
+            <p class="section-subtitle">Pendidikan yang sesuai dengan tahap perkembangan anak</p>
+          </div>
+
+          <div class="baity-age-tabs" data-aos="fade-up">
+            <div class="baity-tabs-header">
+              <div class="baity-tab-button active" data-tab="age1">0-7 Tahun</div>
+              <div class="baity-tab-button" data-tab="age2">7-10 Tahun</div>
+              <div class="baity-tab-button" data-tab="age3">10-Baligh</div>
+            </div>
+            
+            <div class="baity-tabs-content">
+              <!-- Tab 1 Content -->
+              <div class="baity-tab-content active" id="age1">
+                <div class="baity-age-content">
+                  <div class="baity-age-image">
+                    <img src="images/age-1.jpg" alt="0-7 Tahun">
+                  </div>
+                  <div class="baity-age-details">
+                    <h3>Masa Emas Pertumbuhan (Golden Age)</h3>
+                    <ul>
+                      <li><i class="fas fa-check"></i> Fokus pada pembentukan iman</li>
+                      <li><i class="fas fa-check"></i> Pembiasaan adab Islami</li>
+                      <li><i class="fas fa-check"></i> Pengenalan Al-Qur'an melalui metode menyenangkan</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Tab 2 Content -->
+              <div class="baity-tab-content" id="age2">
+                <div class="baity-age-content">
+                  <div class="baity-age-image">
+                    <img src="images/age-2.jpg" alt="7-10 Tahun">
+                  </div>
+                  <div class="baity-age-details">
+                    <h3>Masa Pembelajaran Ilmu</h3>
+                    <ul>
+                      <li><i class="fas fa-check"></i> Pembelajaran Al-Qur'an dengan tartil</li>
+                      <li><i class="fas fa-check"></i> Pemahaman dasar-dasar agama</li>
+                      <li><i class="fas fa-check"></i> Pengembangan karakter Islami</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Tab 3 Content -->
+              <div class="baity-tab-content" id="age3">
+                <div class="baity-age-content">
+                  <div class="baity-age-image">
+                    <img src="images/age-3.jpg" alt="10-Baligh">
+                  </div>
+                  <div class="baity-age-details">
+                    <h3>Masa Pengamalan</h3>
+                    <ul>
+                      <li><i class="fas fa-check"></i> Penerapan ilmu dalam kehidupan</li>
+                      <li><i class="fas fa-check"></i> Tanggung jawab sebagai muslim</li>
+                      <li><i class="fas fa-check"></i> Persiapan menjadi mushlih fil ard</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- New Registration Section -->
+      <section class="baity-registration-section" id="registration">
+        <div class="container">
+          <div class="row justify-content-center">
+            <div class="col-lg-8 text-center" data-aos="fade-up">
+              <h2>Bergabung dengan Baity Quraniy</h2>
+              <p>Daftarkan putra-putri Anda untuk mendapatkan pendidikan Qurani yang bersanad</p>
+              <a href="register.html" class="baity-btn baity-btn-primary">Daftar Sekarang</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Existing sections remain unchanged -->
+      <section class="section section-xl">
+        <div class="container">
+          <div class="row row-50 justify-content-lg-between align-items-lg-center">
+            <!-- Left Column - Parallax Gallery -->
+            <div class="col-lg-6">
+              <div class="box-img-animate">
+                <div class="box-img-animate-item" data-parallax-scroll='{"y": 0, "x": 140, "smoothness": 50 }'>
+                  <img src="images/animate-img-1.jpg" alt="" />
+                </div>
+                <div class="box-img-animate-item" data-parallax-scroll='{"y": 150, "x": 0, "smoothness": 50 }'>
+                  <img src="images/animate-img-2.jpg" alt="" />
+                </div>
+                <div class="box-img-animate-item" data-parallax-scroll='{"y":70, "x": -250, "smoothness": 50 }'>
+                  <img src="images/animate-img-3.jpg" alt="" />
+                </div>
+                <div class="box-img-animate-item" data-parallax-scroll='{"y":20, "x": 20, "smoothness": 50 }'>
+                  <img src="images/animate-img-4.jpg" alt="" />
+                </div>
+                <div class="box-img-animate-item" data-parallax-scroll='{"y":60, "x": 70, "smoothness": 50 }'>
+                  <img src="images/animate-img-5.jpg" alt="" />
+                </div>
+                <div class="box-img-animate-item" data-parallax-scroll='{"y":0, "x": 140, "smoothness": 50 }'>
+                  <img src="images/animate-img-6.jpg" alt="" />
+                </div>
+              </div>
+            </div>
+            
+            <!-- Right Column - Modern Services -->
+            <div class="col-lg-6 col-xl-5">
+              <div class="baity-modern-services">
+                <h3 class="baity-section-title">Our <span>Islamic</span> Services</h3>
+                <p class="baity-text-opacity-80">Comprehensive educational programs grounded in Islamic values</p>
+                
+                <div class="baity-services-accordion">
+                  <!-- Service 1 -->
+                  <div class="baity-service-card active" data-service="0">
+                    <div class="baity-service-header">
+                      <div class="baity-service-icon">
+                        <span class="icon-xl linearicons-graduation-hat icon-primary"></span>
+                      </div>
+                      <h4><a href="#">Islamic Education</a></h4>
+                      <span class="baity-accordion-toggle"></span>
+                    </div>
+                    <div class="baity-service-content">
+                      <p>Engaging learning methods with strong Islamic foundations for holistic development. Our curriculum combines modern pedagogy with traditional Islamic knowledge.</p>
+                      <ul class="baity-service-features">
+                        <li><span class="icon linearicons-check"></span> Age-appropriate Islamic studies</li>
+                        <li><span class="icon linearicons-check"></span> Interactive learning materials</li>
+                        <li><span class="icon linearicons-check"></span> Qualified Islamic teachers</li>
+                      </ul>
+                      <a href="#" class="button button-primary button-sm">Explore Program <span class="icon linearicons-arrow-right"></span></a>
+                    </div>
+                  </div>
+                  
+                  <!-- Service 2 -->
+                  <div class="baity-service-card" data-service="1">
+                    <div class="baity-service-header">
+                      <div class="baity-service-icon">
+                        <span class="icon-xl linearicons-book2 icon-primary"></span>
+                      </div>
+                      <h4><a href="#">Quran Memorization</a></h4>
+                      <span class="baity-accordion-toggle"></span>
+                    </div>
+                    <div class="baity-service-content">
+                      <p>Child-friendly Quran memorization program with proven effective techniques that make hifz enjoyable and sustainable for young minds.</p>
+                      <ul class="baity-service-features">
+                        <li><span class="icon linearicons-check"></span> Personalized memorization plans</li>
+                        <li><span class="icon linearicons-check"></span> Tajweed perfection</li>
+                        <li><span class="icon linearicons-check"></span> Revision systems</li>
+                      </ul>
+                      <a href="#" class="button button-primary button-sm">Explore Program <span class="icon linearicons-arrow-right"></span></a>
+                    </div>
+                  </div>
+                  
+                  <!-- Service 3 -->
+                  <div class="baity-service-card" data-service="2">
+                    <div class="baity-service-header">
+                      <div class="baity-service-icon">
+                        <span class="icon-xl linearicons-child icon-primary"></span>
+                      </div>
+                      <h4><a href="#">Character Building</a></h4>
+                      <span class="baity-accordion-toggle"></span>
+                    </div>
+                    <div class="baity-service-content">
+                      <p>Developing noble character from an early age based on Islamic values through practical activities and role modeling.</p>
+                      <ul class="baity-service-features">
+                        <li><span class="icon linearicons-check"></span> Prophetic manners training</li>
+                        <li><span class="icon linearicons-check"></span> Islamic etiquette</li>
+                        <li><span class="icon linearicons-check"></span> Community service projects</li>
+                      </ul>
+                      <a href="#" class="button button-primary button-sm">Explore Program <span class="icon linearicons-arrow-right"></span></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Program Unggulan Section with Centered Cards -->
+      <section id="program-unggulan" class="baity-program-section">
+        <div class="container">
+          <div class="baity-section-header" data-aos="fade-up">
+            <h2 class="baity-section-title">Program <span class="baity-text-highlight">Unggulan</span></h2>
+            <p class="baity-section-subtitle">Kurikulum terbaik untuk mengoptimalkan potensi anak usia dini</p>
+            <div class="baity-section-divider"></div>
+          </div>
+
+          <div class="baity-program-grid">
+            <!-- Fun Learning -->
+            <div class="baity-program-card" data-aos="fade-up" data-aos-delay="100">
+              <div class="baity-program-icon">
+                <img src="https://cdn-icons-png.flaticon.com/512/2779/2779775.png" alt="Fun Learning">
+                <div class="baity-icon-bg"></div>
+              </div>
+              <h3 class="baity-program-title">Fun Learning</h3>
+              <p class="baity-program-desc">Pembelajaran menyenangkan melalui bermain dan eksplorasi</p>
+              <div class="baity-program-features">
+                <ul>
+                  <li><i class="fas fa-check-circle"></i> Metode belajar sambil bermain</li>
+                  <li><i class="fas fa-check-circle"></i> Aktivitas outdoor & indoor</li>
+                  <li><i class="fas fa-check-circle"></i> Pengembangan kreativitas</li>
+                </ul>
+              </div>
+              <div class="baity-program-footer">
+                <button class="baity-program-btn baity-modal-trigger" data-modal="modal-fun-learning">Detail Program <i class="fas fa-arrow-right"></i></button>
+              </div>
+              <div class="baity-program-hover-effect"></div>
+            </div>
+
+            <!-- Character Building -->
+            <div class="baity-program-card" data-aos="fade-up" data-aos-delay="200">
+              <div class="baity-program-icon">
+                <img src="https://cdn-icons-png.flaticon.com/512/2232/2232688.png" alt="Character Building">
+                <div class="baity-icon-bg"></div>
+              </div>
+              <h3 class="baity-program-title">Character Building</h3>
+              <p class="baity-program-desc">Pembentukan karakter dan nilai-nilai positif sejak dini</p>
+              <div class="baity-program-features">
+                <ul>
+                  <li><i class="fas fa-check-circle"></i> Pendidikan moral & agama</li>
+                  <li><i class="fas fa-check-circle"></i> Pembiasaan hidup disiplin</li>
+                  <li><i class="fas fa-check-circle"></i> Sosialisasi & teamwork</li>
+                </ul>
+              </div>
+              <div class="baity-program-footer">
+                <button class="baity-program-btn baity-modal-trigger" data-modal="modal-character">Detail Program <i class="fas fa-arrow-right"></i></button>
+              </div>
+              <div class="baity-program-hover-effect"></div>
+            </div>
+
+            <!-- Language Development -->
+            <div class="baity-program-card" data-aos="fade-up" data-aos-delay="300">
+              <div class="baity-program-icon">
+                <img src="https://cdn-icons-png.flaticon.com/512/4052/4052987.png" alt="Language Development">
+                <div class="baity-icon-bg"></div>
+              </div>
+              <h3 class="baity-program-title">Language Development</h3>
+              <p class="baity-program-desc">Pengembangan kemampuan berbahasa Inggris & Indonesia</p>
+              <div class="baity-program-features">
+                <ul>
+                  <li><i class="fas fa-check-circle"></i> Kosakata dasar harian</li>
+                  <li><i class="fas fa-check-circle"></i> Storytelling interaktif</li>
+                  <li><i class="fas fa-check-circle"></i> Pengucapan yang benar</li>
+                </ul>
+              </div>
+              <div class="baity-program-footer">
+                <button class="baity-program-btn baity-modal-trigger" data-modal="modal-language">Detail Program <i class="fas fa-arrow-right"></i></button>
+              </div>
+              <div class="baity-program-hover-effect"></div>
+            </div>
+
+            <!-- Art & Creativity -->
+            <div class="baity-program-card" data-aos="fade-up" data-aos-delay="400">
+              <div class="baity-program-icon">
+                <img src="https://cdn-icons-png.flaticon.com/512/3463/3463723.png" alt="Art & Creativity">
+                <div class="baity-icon-bg"></div>
+              </div>
+              <h3 class="baity-program-title">Art & Creativity</h3>
+              <p class="baity-program-desc">Ekspresi diri melalui seni dan kegiatan kreatif</p>
+              <div class="baity-program-features">
+                <ul>
+                  <li><i class="fas fa-check-circle"></i> Melukis & mewarnai</li>
+                  <li><i class="fas fa-check-circle"></i> Kerajinan tangan</li>
+                  <li><i class="fas fa-check-circle"></i> Musik & gerak</li>
+                </ul>
+              </div>
+              <div class="baity-program-footer">
+                <button class="baity-program-btn baity-modal-trigger" data-modal="modal-art">Detail Program <i class="fas fa-arrow-right"></i></button>
+              </div>
+              <div class="baity-program-hover-effect"></div>
+            </div>
+          </div>
+
+          <div class="baity-program-cta" data-aos="fade-up" data-aos-delay="500">
+            <p>Ingin mengetahui lebih detail tentang program kami?</p>
+            <a href="#kontak" class="baity-cta-btn">Konsultasi Gratis <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        
+        <div class="baity-program-decoration">
+          <div class="baity-deco-1"></div>
+          <div class="baity-deco-2"></div>
+          <div class="baity-deco-3"></div>
+        </div>
+      </section>
+
+      <!-- Fasilitas Section -->
+      <section id="fasilitas" class="baity-facilities-section">
+        <div class="container">
+          <div class="baity-section-header" data-aos="fade-up">
+            <h2 class="baity-section-title">Fasilitas <span class="baity-text-highlight">Unggulan</span></h2>
+            <p class="baity-section-subtitle">Lingkungan belajar yang nyaman dan aman untuk mendukung perkembangan anak</p>
+            <div class="baity-section-divider"></div>
+          </div>
+
+          <div class="baity-facilities-container">
+            <!-- Main Facility with Slider -->
+            <div class="baity-facility-hero" data-aos="fade-right">
+              <div class="baity-facility-slider">
+                <div class="baity-slider-item active" style="background-image: url('https://images.unsplash.com/photo-1588072432836-e10032774350?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80')">
+                  <div class="baity-slider-content">
+                    <h3>Ruang Kelas Interaktif</h3>
+                    <p>Desain ergonomis dengan peralatan belajar modern</p>
+                  </div>
+                </div>
+                <div class="baity-slider-item" style="background-image: url('https://images.unsplash.com/photo-1541692641319-981cc79ee10a?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80')">
+                  <div class="baity-slider-content">
+                    <h3>Area Bermain Outdoor</h3>
+                    <p>Lapangan luas dengan permainan edukatif</p>
+                  </div>
+                </div>
+                <div class="baity-slider-item" style="background-image: url('https://images.unsplash.com/photo-1605106702734-205df224ecce?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80')">
+                  <div class="baity-slider-content">
+                    <h3>Perpustakaan Mini</h3>
+                    <p>Koleksi buku anak berkualitas dengan ruang baca nyaman</p>
+                  </div>
+                </div>
+              </div>
+              <div class="baity-slider-controls">
+                <button class="baity-slider-prev"><i class="fas fa-chevron-left"></i></button>
+                <div class="baity-slider-dots"></div>
+                <button class="baity-slider-next"><i class="fas fa-chevron-right"></i></button>
+              </div>
+            </div>
+
+            <!-- Facilities Grid -->
+            <div class="baity-facilities-grid" data-aos="fade-left">
+              <!-- Facility 1 -->
+              <div class="baity-facility-card">
+                <div class="baity-facility-icon">
+                  <i class="fas fa-shield-alt"></i>
+                </div>
+                <h3>Keamanan 24 Jam</h3>
+                <p>Sistem keamanan lengkap dengan CCTV dan petugas keamanan</p>
+                <div class="baity-facility-hover">
+                  <ul>
+                    <li><i class="fas fa-check"></i> CCTV di semua area</li>
+                    <li><i class="fas fa-check"></i> Pintu gerbang terkendali</li>
+                    <li><i class="fas fa-check"></i> Sistem pemantauan orangtua</li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Facility 2 -->
+              <div class="baity-facility-card">
+                <div class="baity-facility-icon">
+                  <i class="fas fa-utensils"></i>
+                </div>
+                <h3>Kantin Sehat</h3>
+                <p>Menu makanan bergizi dengan bahan berkualitas</p>
+                <div class="baity-facility-hover">
+                  <ul>
+                    <li><i class="fas fa-check"></i> Menu harian bergizi</li>
+                    <li><i class="fas fa-check"></i> Bahan organik</li>
+                    <li><i class="fas fa-check"></i> Pengawasan gizi</li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Facility 3 -->
+              <div class="baity-facility-card">
+                <div class="baity-facility-icon">
+                  <i class="fas fa-procedures"></i>
+                </div>
+                <h3>Klinik Kecil</h3>
+                <p>Pemeriksaan kesehatan rutin oleh tenaga medis</p>
+                <div class="baity-facility-hover">
+                  <ul>
+                    <li><i class="fas fa-check"></i> P3K lengkap</li>
+                    <li><i class="fas fa-check"></i> Pemeriksaan berkala</li>
+                    <li><i class="fas fa-check"></i> Catatan kesehatan digital</li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Facility 4 -->
+              <div class="baity-facility-card">
+                <div class="baity-facility-icon">
+                  <i class="fas fa-bus"></i>
+                </div>
+                <h3>Transportasi Sekolah</h3>
+                <p>Armada transportasi aman dengan GPS tracking</p>
+                <div class="baity-facility-hover">
+                  <ul>
+                    <li><i class="fas fa-check"></i> Armada terkini</li>
+                    <li><i class="fas fa-check"></i> Pengemudi berpengalaman</li>
+                    <li><i class="fas fa-check"></i> Sistem tracking orangtua</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="baity-facility-cta" data-aos="fade-up">
+            <p>Ingin melihat langsung fasilitas kami?</p>
+            <a href="#tour" class="baity-cta-btn">Jadwalkan Tur Sekolah <i class="fas fa-calendar-alt"></i></a>
+          </div>
+        </div>
+        
+        <div class="baity-facility-decoration">
+          <div class="baity-deco-circle-1"></div>
+          <div class="baity-deco-circle-2"></div>
+          <div class="baity-deco-dots"></div>
+        </div>
+      </section>
+
+      <!-- Modern Footer -->
+      <footer class="section baity-footer-modern">
+        <div class="container wow-outer">
+          <div class="wow fadeIn">
+            <div class="baity-footer-grid">
+              <!-- Logo & Deskripsi -->
+              <div class="baity-footer-brand">
+                <a href="index.html">
+                  <img
+                    src="images/Logo Albina Indonesia Minimalis.png"
+                    alt="Baity Indonesia"
+                    width="207"
+                    height="51"
+                  />
+                </a>
+                <p class="baity-footer-text">
+                  Baity Indonesia membantu mewujudkan masyarakat yang lebih
+                  sejahtera melalui program-program berkelanjutan.
+                </p>
+              </div>
+
+              <!-- Quick Links -->
+              <div class="baity-footer-links">
+                <h5 class="baity-footer-title">Quick Links</h5>
+                <ul class="baity-footer-nav">
+                  <li><a href="about-us.html">About Us</a></li>
+                  <li><a href="typography.html">Programs</a></li>
+                  <li><a href="contacts.html">Contact Us</a></li>
+                </ul>
+              </div>
+
+              <!-- Kontak -->
+              <div class="baity-footer-contact">
+                <h5 class="baity-footer-title">Contact Info</h5>
+                <ul class="baity-footer-contact-list">
+                  <li class="baity-address">Jl. Contoh No. 123, Jakarta</li>
+                  <li class="baity-phone">
+                    <a href="tel:+628123456789">+62 812 3456 789</a>
+                  </li>
+                  <li class="baity-email">
+                    <a href="mailto:info@baity.id">info@baity.id</a>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- Sosial Media -->
+              <div class="baity-footer-social">
+                <h5 class="baity-footer-title">Follow Us</h5>
+                <div class="baity-social-buttons">
+                  <a
+                    href="#"
+                    class="baity-social-button baity-facebook"
+                    aria-label="Facebook"
+                  >
+                    <i class="fab fa-facebook-f"></i>
+                  </a>
+                  <a
+                    href="#"
+                    class="baity-social-button baity-instagram"
+                    aria-label="Instagram"
+                  >
+                    <i class="fab fa-instagram"></i>
+                  </a>
+                  <a
+                    href="#"
+                    class="baity-social-button baity-youtube"
+                    aria-label="YouTube"
+                  >
+                    <i class="fab fa-youtube"></i>
+                  </a>
+                  <a
+                    href="#"
+                    class="baity-social-button baity-linkedin"
+                    aria-label="LinkedIn"
+                  >
+                    <i class="fab fa-linkedin-in"></i>
+                  </a>
+                </div>
+
+                <!-- Newsletter -->
+                <div class="baity-newsletter">
+                  <h6>Subscribe Newsletter</h6>
+                  <form class="baity-newsletter-form">
+                    <input type="email" placeholder="Your email" required />
+                    <button type="submit">
+                      <i class="fas fa-paper-plane"></i>
+                    </button>
+                  </form>
+                </div>
+              </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="baity-footer-copyright">
+              <p>
+                &copy; <span class="copyright-year"></span> Baity Indonesia.
+                All Rights Reserved.
+              </p>
+              <div class="baity-footer-legal">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+    <div class="snackbars" id="form-output-global"></div>
+    <script src="js/core.min.js"></script>
+    <!-- Tambahkan AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/script.js"></script>
+    <!-- New JavaScript for additional sections -->
+    <script>
+      // Tab functionality for age-specific programs
+      document.addEventListener('DOMContentLoaded', function() {
+        const tabButtons = document.querySelectorAll('.baity-tab-button');
+        
+        tabButtons.forEach(button => {
+          button.addEventListener('click', function() {
+            // Remove active class from all buttons
+            tabButtons.forEach(btn => btn.classList.remove('active'));
+            
+            // Add active class to clicked button
+            this.classList.add('active');
+            
+            // Hide all tab contents
+            document.querySelectorAll('.baity-tab-content').forEach(content => {
+              content.classList.remove('active');
+            });
+            
+            // Show the corresponding tab content
+            const tabId = this.getAttribute('data-tab');
+            document.getElementById(tabId).classList.add('active');
+          });
+        });
+        
+        // Initialize AOS
+        AOS.init({
+          duration: 800,
+          easing: 'ease-in-out',
+          once: true,
+          offset: 100
+        });
+
+        // Existing JavaScript remains unchanged
+        document.querySelector('.copyright-year').textContent = new Date().getFullYear();
+
+        function animateValue(element, start, end, duration) {
+          let startTimestamp = null;
+          const step = (timestamp) => {
+            if (!startTimestamp) startTimestamp = timestamp;
+            const progress = Math.min((timestamp - startTimestamp) / duration, 1);
+            element.innerHTML = Math.floor(progress * (end - start) + start);
+            if (progress < 1) {
+              window.requestAnimationFrame(step);
+            }
+          };
+          window.requestAnimationFrame(step);
+        }
+
+        function startCountingWhenVisible() {
+          const counters = document.querySelectorAll('.baity-stat-number');
+          const options = {
+            threshold: 0.5
+          };
+
+          const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+              if (entry.isIntersecting) {
+                const target = +entry.target.getAttribute('data-count');
+                animateValue(entry.target, 0, target, 2000);
+                observer.unobserve(entry.target);
+              }
+            });
+          }, options);
+
+          counters.forEach(counter => {
+            observer.observe(counter);
+          });
+        }
+
+        startCountingWhenVisible();
+
+        // Mobile Menu Toggle Functionality
+        document.getElementById("mobileMenuToggle").addEventListener("click", function() {
+          document.querySelector(".baity-header-container").classList.toggle("active");
+          document.getElementById("mobileNav").classList.toggle("active");
+          this.classList.toggle("active");
+        });
+
+        // Services Accordion
+        const baityServiceCards = document.querySelectorAll('.baity-service-card');
+        
+        baityServiceCards.forEach(card => {
+          const header = card.querySelector('.baity-service-header');
+          
+          header.addEventListener('click', function() {
+            // Close all cards first
+            baityServiceCards.forEach(c => {
+              if(c !== card) {
+                c.classList.remove('active');
+                c.querySelector('.baity-service-content').style.maxHeight = '0';
+                c.querySelector('.baity-service-content').style.padding = '0 20px';
+              }
+            });
+            
+            // Toggle current card
+            card.classList.toggle('active');
+            const content = card.querySelector('.baity-service-content');
+            
+            if(card.classList.contains('active')) {
+              content.style.maxHeight = content.scrollHeight + 'px';
+              content.style.padding = '0 20px 20px';
+            } else {
+              content.style.maxHeight = '0';
+              content.style.padding = '0 20px';
+            }
+          });
+        });
+        
+        // Activate first service by default
+        if(baityServiceCards.length > 0) {
+          baityServiceCards[0].classList.add('active');
+          baityServiceCards[0].querySelector('.baity-service-content').style.maxHeight = 
+            baityServiceCards[0].querySelector('.baity-service-content').scrollHeight + 'px';
+          baityServiceCards[0].querySelector('.baity-service-content').style.padding = '0 20px 20px';
+        }
+
+        // Slider functionality
+        const baitySliderItems = document.querySelectorAll('.baity-slider-item');
+        const baityDotsContainer = document.querySelector('.baity-slider-dots');
+        const baityPrevBtn = document.querySelector('.baity-slider-prev');
+        const baityNextBtn = document.querySelector('.baity-slider-next');
+        let currentSlide = 0;
+        
+        // Create dots
+        baitySliderItems.forEach((_, index) => {
+          const dot = document.createElement('div');
+          dot.classList.add('baity-dot');
+          if(index === 0) dot.classList.add('active');
+          dot.addEventListener('click', () => goToSlide(index));
+          baityDotsContainer.appendChild(dot);
+        });
+        
+        const baityDots = document.querySelectorAll('.baity-dot');
+        
+        // Next slide
+        baityNextBtn.addEventListener('click', () => {
+          currentSlide = (currentSlide + 1) % baitySliderItems.length;
+          updateSlider();
+        });
+        
+        // Previous slide
+        baityPrevBtn.addEventListener('click', () => {
+          currentSlide = (currentSlide - 1 + baitySliderItems.length) % baitySliderItems.length;
+          updateSlider();
+        });
+        
+        // Go to specific slide
+        function goToSlide(index) {
+          currentSlide = index;
+          updateSlider();
+        }
+        
+        // Update slider state
+        function updateSlider() {
+          baitySliderItems.forEach((item, index) => {
+            item.classList.toggle('active', index === currentSlide);
+          });
+          
+          baityDots.forEach((dot, index) => {
+            dot.classList.toggle('active', index === currentSlide);
+          });
+        }
+        
+        // Auto slide change
+        let slideInterval = setInterval(() => {
+          currentSlide = (currentSlide + 1) % baitySliderItems.length;
+          updateSlider();
+        }, 5000);
+        
+        // Pause on hover
+        const baitySlider = document.querySelector('.baity-facility-slider');
+        baitySlider.addEventListener('mouseenter', () => {
+          clearInterval(slideInterval);
+        });
+        
+        baitySlider.addEventListener('mouseleave', () => {
+          slideInterval = setInterval(() => {
+            currentSlide = (currentSlide + 1) % baitySliderItems.length;
+            updateSlider();
+          }, 5000);
+        });
+
+        // Modal functionality - Fixed version
+        document.addEventListener('click', function(e) {
+          // Handle modal triggers
+          if (e.target.classList.contains('baity-modal-trigger')) {
+            const modalId = e.target.getAttribute('data-modal');
+            const modal = document.getElementById(modalId);
+            if (modal) {
+              modal.classList.add('active');
+              document.body.style.overflow = 'hidden';
+            }
+          }
+          
+          // Handle modal close buttons
+          if (e.target.classList.contains('modal-close') || 
+              e.target.closest('.modal-close')) {
+            const modal = e.target.closest('.program-modal');
+            if (modal) {
+              modal.classList.remove('active');
+              document.body.style.overflow = '';
+            }
+          }
+          
+          // Handle modal overlay clicks
+          if (e.target.classList.contains('modal-overlay')) {
+            const modal = e.target.closest('.program-modal');
+            if (modal) {
+              modal.classList.remove('active');
+              document.body.style.overflow = '';
+            }
+          }
+          
+          // Handle modal footer close buttons
+          if (e.target.classList.contains('modal-btn') && 
+              e.target.classList.contains('modal-close')) {
+            const modal = e.target.closest('.program-modal');
+            if (modal) {
+              modal.classList.remove('active');
+              document.body.style.overflow = '';
+            }
+          }
+        });
+        
+        // Close with ESC key
+        document.addEventListener('keydown', function(e) {
+          if (e.key === 'Escape') {
+            document.querySelectorAll('.program-modal').forEach(modal => {
+              modal.classList.remove('active');
+              document.body.style.overflow = '';
+            });
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

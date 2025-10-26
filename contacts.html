@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html class="wide wow-animation" lang="en">
+  <head>
+    <title>Contact - Baity Quraniy</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <link rel="icon" href="images/favicon.png" type="image/x-icon">
+    
+    <!-- Fonts -->
+    <link rel="stylesheet" type="text/css" href="//fonts.googleapis.com/css?family=Poppins:300,300i,400,500,600,700,800,900,900i%7CRoboto:400%7CRubik:100,400,700">
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Site CSS -->
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/fonts.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/contact.css">
+    
+    <style>
+      /* New Styles for Baity Contact Sections */
+      .baity-contact-hero {
+        background: linear-gradient(135deg, #8e44ad 0%, #3498db 100%);
+        color: white;
+        padding: 120px 0 80px;
+        position: relative;
+        overflow: hidden;
+        text-align: center;
+      }
+      
+      .baity-contact-hero h1 {
+        font-family: 'Amiri', serif;
+        font-size: 3rem;
+        margin-bottom: 20px;
+      }
+      
+      .baity-contact-hero p {
+        font-size: 1.2rem;
+        max-width: 700px;
+        margin: 0 auto 30px;
+      }
+      
+      .baity-breadcrumbs {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 0.9rem;
+      }
+      
+      .baity-breadcrumbs a {
+        color: white;
+        text-decoration: none;
+        margin: 0 5px;
+      }
+      
+      .baity-breadcrumbs span {
+        margin: 0 5px;
+      }
+      
+      .baity-hero-pattern {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-image: url('../images/islamic-pattern.png');
+        opacity: 0.1;
+        z-index: 1;
+      }
+      
+      .baity-admission-section {
+        padding: 80px 0;
+        background-color: white;
+      }
+      
+      .baity-admission-timeline {
+        max-width: 800px;
+        margin: 0 auto;
+        position: relative;
+      }
+      
+      .baity-admission-timeline::before {
+        content: '';
+        position: absolute;
+        left: 150px;
+        top: 0;
+        bottom: 0;
+        width: 4px;
+        background: #8e44ad;
+        z-index: 1;
+      }
+      
+      .baity-timeline-item {
+        display: flex;
+        margin-bottom: 30px;
+        position: relative;
+        z-index: 2;
+      }
+      
+      .baity-timeline-date {
+        width: 150px;
+        flex-shrink: 0;
+        font-weight: 600;
+        color: #8e44ad;
+        padding-right: 20px;
+        text-align: right;
+      }
+      
+      .baity-timeline-content {
+        background: white;
+        border: 1px solid #eee;
+        border-radius: 10px;
+        padding: 20px;
+        flex-grow: 1;
+        box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+        position: relative;
+        margin-left: 20px;
+      }
+      
+      .baity-timeline-content::before {
+        content: '';
+        position: absolute;
+        left: -10px;
+        top: 20px;
+        width: 20px;
+        height: 20px;
+        background: white;
+        border: 3px solid #8e44ad;
+        border-radius: 50%;
+        z-index: 2;
+      }
+      
+      .baity-teachers-section {
+        padding: 80px 0;
+        background-color: #f9f9f9;
+      }
+      
+      .baity-teachers-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 30px;
+        max-width: 800px;
+        margin: 0 auto;
+      }
+      
+      .baity-teacher-card {
+        background: white;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        transition: transform 0.3s ease;
+      }
+      
+      .baity-teacher-card:hover {
+        transform: translateY(-10px);
+      }
+      
+      .baity-teacher-image {
+        height: 200px;
+        overflow: hidden;
+      }
+      
+      .baity-teacher-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.5s ease;
+      }
+      
+      .baity-teacher-card:hover .baity-teacher-image img {
+        transform: scale(1.1);
+      }
+      
+      .baity-teacher-details {
+        padding: 20px;
+      }
+      
+      .baity-teacher-details h3 {
+        font-family: 'Amiri', serif;
+        font-size: 1.5rem;
+        color: #2c3e50;
+        margin-bottom: 5px;
+      }
+      
+      .baity-teacher-sanad {
+        font-size: 0.8rem;
+        color: #8e44ad;
+        font-style: italic;
+        margin-bottom: 10px;
+      }
+      
+      .baity-teacher-contact {
+        display: inline-flex;
+        align-items: center;
+        padding: 8px 15px;
+        background: #25D366;
+        color: white;
+        border-radius: 5px;
+        text-decoration: none;
+        font-weight: 500;
+        transition: all 0.3s ease;
+      }
+      
+      .baity-teacher-contact:hover {
+        background: #128C7E;
+      }
+      
+      .baity-teacher-contact i {
+        margin-right: 8px;
+      }
+      
+      /* Existing styles remain unchanged */
+      .ie-panel{
+        display: none;
+        background: #212121;
+        padding: 10px 0;
+        box-shadow: 3px 3px 5px 0 rgba(0,0,0,.3);
+        clear: both;
+        text-align:center;
+        position: relative;
+        z-index: 1;
+      } 
+      html.ie-10 .ie-panel, html.lt-ie-10 .ie-panel {
+        display: block;
+      }
+    </style>
+  </head>
+  <body class="baity-body">
+    <div class="ie-panel"><a href="http://windows.microsoft.com/en-US/internet-explorer/"><img src="images/ie8-panel/warning_bar_0000_us.jpg" height="42" width="820" alt="You are using an outdated browser. For a faster, safer browsing experience, upgrade for free today."></a></div>
+    
+    <div class="preloader">
+      <div class="preloader-body">
+        <div class="cssload-container">
+          <div class="cssload-speeding-wheel"></div>
+        </div>
+        <p>Loading...</p>
+      </div>
+    </div>
+    
+    <div class="page">
+      <!-- Page Header-->
+      <header class="baity-custom-header">
+        <div class="baity-header-container">
+          <!-- Logo -->
+          <div class="baity-header-logo">
+            <a href="index.html">
+              <img
+                src="images/Logo Albina Indonesia Minimalis.png"
+                alt="Baity Indonesia"
+                width="180"
+              />
+            </a>
+          </div>
+
+          <!-- Desktop Navigation -->
+          <nav class="baity-desktop-nav">
+            <ul class="baity-nav-list">
+              <li class="baity-nav-item">
+                <a href="index.html" class="baity-nav-link">Home</a>
+              </li>
+              <li class="baity-nav-item">
+                <a href="about-us.html" class="baity-nav-link">About Us</a>
+              </li>
+              <li class="baity-nav-item">
+                <a href="typography.html" class="baity-nav-link">Programs</a>
+              </li>
+              <li class="baity-nav-item">
+                <a href="contacts.html" class="baity-nav-link">Contact</a>
+              </li>
+            </ul>
+          </nav>
+
+          <!-- Mobile Menu Toggle -->
+          <div class="baity-mobile-menu-toggle" id="mobileMenuToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+
+          <!-- Mobile Navigation (includes Daftar button) -->
+          <nav class="baity-mobile-nav" id="mobileNav">
+            <ul class="baity-mobile-nav-list">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about-us.html">About Us</a></li>
+              <li><a href="typography.html">Programs</a></li>
+              <li><a href="contacts.html">Contact</a></li>
+              <li class="baity-mobile-register-btn">
+                <a href="register.html">Daftar</a>
+              </li>
+            </ul>
+          </nav>
+
+          <!-- Desktop Register Button -->
+          <div class="baity-desktop-register-btn">
+            <a href="register.html" class="baity-register-btn">Daftar</a>
+          </div>
+        </div>
+      </header>
+
+      <!-- New Contact Hero Section -->
+      <section class="baity-contact-hero">
+        <div class="container">
+          <h1 data-aos="fade-up">Hubungi Kami</h1>
+          <p data-aos="fade-up" data-aos-delay="100">Informasi pendaftaran dan kunjungan ke Baity Quraniy</p>
+          <div class="baity-breadcrumbs" data-aos="fade-up" data-aos-delay="200">
+            <a href="index.html">Home</a>
+            <span>/</span>
+            <a href="contacts.html">Contact</a>
+          </div>
+        </div>
+        <div class="baity-hero-pattern"></div>
+      </section>
+
+      <!-- New Admission Timeline Section -->
+      <section class="baity-admission-section">
+        <div class="container">
+          <div class="section-header" data-aos="fade-up">
+            <h2 class="section-title">Informasi Pendaftaran</h2>
+            <p class="section-subtitle">Jadwal penting untuk calon siswa Baity Quraniy</p>
+          </div>
+
+          <div class="baity-admission-timeline" data-aos="fade-up">
+            <div class="baity-timeline-item">
+              <div class="baity-timeline-date">20 Februari 2025</div>
+              <div class="baity-timeline-content">
+                <h3>Pendaftaran Dibuka</h3>
+                <p>Pendaftaran dibuka hingga kuota terpenuhi</p>
+              </div>
+            </div>
+            
+            <div class="baity-timeline-item">
+              <div class="baity-timeline-date">1 Maret 2052</div>
+              <div class="baity-timeline-content">
+                <h3>Open House</h3>
+                <p>1 Ramadhan 1446H, Pukul 08.00 - 11.00 WIB</p>
+              </div>
+            </div>
+            
+            <div class="baity-timeline-item">
+              <div class="baity-timeline-date">03 - 13 Maret</div>
+              <div class="baity-timeline-content">
+                <h3>Trial Class</h3>
+                <p>Pukul 08.00 - 10.00 WIB</p>
+              </div>
+            </div>
+            
+            <div class="baity-timeline-item">
+              <div class="baity-timeline-date">14 April - 29 Mei 2025</div>
+              <div class="baity-timeline-content">
+                <h3>Trial Class Lanjutan</h3>
+                <p>Pukul 08.00 - 10.00 WIB</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- New Teachers Contact Section -->
+      <section class="baity-teachers-section">
+        <div class="container">
+          <div class="section-header" data-aos="fade-up">
+            <h2 class="section-title">Kontak Pengajar</h2>
+            <p class="section-subtitle">Hubungi langsung pengajar kami</p>
+          </div>
+          
+          <div class="baity-teachers-grid">
+            <div class="baity-teacher-card" data-aos="fade-up">
+              <div class="baity-teacher-image">
+                <img src="images/teacher1.jpg" alt="Ustadz Muhammad">
+              </div>
+              <div class="baity-teacher-details">
+                <h3>Ustadz Muhammad Al-Fatih</h3>
+                <p class="baity-teacher-sanad">Sanad: Jazariyyah → Syathibiyyah → Qalun → Nafi' → Rasulullah ﷺ</p>
+                <p>Spesialis Qira'at dan Tahfizh Al-Qur'an</p>
+                <a href="https://wa.me/6281234567890" class="baity-teacher-contact">
+                  <i class="fab fa-whatsapp"></i> Hubungi
+                </a>
+              </div>
+            </div>
+            
+            <div class="baity-teacher-card" data-aos="fade-up" data-aos-delay="100">
+              <div class="baity-teacher-image">
+                <img src="images/teacher2.jpg" alt="Ustadzah Aisyah">
+              </div>
+              <div class="baity-teacher-details">
+                <h3>Ustadzah Aisyah Rahmah</h3>
+                <p class="baity-teacher-sanad">Sanad: Ad-Dani → Abu Amr → Ashim → Rasulullah ﷺ</p>
+                <p>Ahli Pendidikan Anak Usia Dini</p>
+                <a href="https://wa.me/6285881805120" class="baity-teacher-contact">
+                  <i class="fab fa-whatsapp"></i> Hubungi
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Existing sections remain unchanged -->
+      <section class="parallax-container" data-parallax-img="images/bg-breadcrumbs-about.jpg">
+        <div class="parallax-content breadcrumbs-custom context-dark">
+          <div class="container">
+            <div class="row justify-content-center">
+              <div class="col-12 col-lg-9" data-aos="fade-up" data-aos-duration="800">
+                <h2 class="breadcrumbs-custom-title">Get In Touch</h2>
+                <ul class="breadcrumbs-custom-path">
+                  <li><a href="index.html">Home</a></li>
+                  <li class="active">Contact Us</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Cards with Hover Effects -->
+      <section class="section section-lg text-center bg-default">
+        <div class="container">
+          <div class="row row-50">
+            <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+              <div class="baity-contact-card">
+                <div class="baity-contact-icon baity-bg-skyblue-soft">
+                  <span class="icon-xl fa fa-phone-alt"></span>
+                </div>
+                <div class="baity-contact-content">
+                  <h4 class="baity-contact-title">Call Us</h4>
+                  <p class="baity-contact-text">Available 24/7 for your questions</p>
+                  <a href="tel:1-800-123-1234" class="baity-contact-link">1-800-123-1234</a>
+                </div>
+                <div class="baity-contact-wave"></div>
+              </div>
+            </div>
+            
+            <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+              <div class="baity-contact-card">
+                <div class="baity-contact-icon baity-bg-skyblue-medium">
+                  <span class="icon-xl fa fa-map-marker-alt"></span>
+                </div>
+                <div class="baity-contact-content">
+                  <h4 class="baity-contact-title">Visit Us</h4>
+                  <p class="baity-contact-text">Come say hello at our office</p>
+                  <a href="#" class="baity-contact-link">51 Francis Street, Darlinghurst NSW 2010</a>
+                </div>
+                <div class="baity-contact-wave"></div>
+              </div>
+            </div>
+            
+            <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+              <div class="baity-contact-card">
+                <div class="baity-contact-icon baity-bg-skyblue-dark">
+                  <span class="icon-xl fa fa-paper-plane"></span>
+                </div>
+                <div class="baity-contact-content">
+                  <h4 class="baity-contact-title">Email Us</h4>
+                  <p class="baity-contact-text">We'll respond within 24 hours</p>
+                  <a href="mailto:info@demolink.org" class="baity-contact-link">info@demolink.org</a>
+                </div>
+                <div class="baity-contact-wave"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Contact Form with Floating Labels -->
+      <section class="section section-lg baity-bg-skyblue-soft" id="contact-form">
+        <div class="container">
+          <div class="row justify-content-center">
+            <div class="col-lg-10">
+              <div class="baity-contact-form-wrapper" data-aos="zoom-in">
+                <div class="baity-contact-form-header text-center">
+                  <h3 class="baity-form-title">Send Us a Message</h3>
+                  <p class="baity-form-subtitle">We'd love to hear from you! Fill out the form below and we'll get back to you as soon as possible.</p>
+                </div>
+                
+                <form class="rd-form modern-form" data-form-output="form-output-global" data-form-type="contact" method="post" action="bat/rd-mailform.php">
+                  <div class="form-row">
+                    <div class="col-md-6">
+                      <div class="baity-form-group baity-floating-label">
+                        <input class="baity-form-control" id="contact-name" type="text" name="name" required>
+                        <label for="contact-name">Your Name</label>
+                        <div class="baity-form-border"></div>
+                      </div>
+                    </div>
+                    <div class="col-md-6">
+                      <div class="baity-form-group baity-floating-label">
+                        <input class="baity-form-control" id="contact-email" type="email" name="email" required>
+                        <label for="contact-email">Email Address</label>
+                        <div class="baity-form-border"></div>
+                      </div>
+                    </div>
+                  </div>
+                  
+                  <div class="baity-form-group baity-floating-label">
+                    <input class="baity-form-control" id="contact-phone" type="tel" name="phone">
+                    <label for="contact-phone">Phone Number (optional)</label>
+                    <div class="baity-form-border"></div>
+                  </div>
+                  
+                  <div class="baity-form-group baity-floating-label">
+                    <textarea class="baity-form-control" id="contact-message" name="message" rows="4" required></textarea>
+                    <label for="contact-message">Your Message</label>
+                    <div class="baity-form-border"></div>
+                  </div>
+                  
+                  <div class="text-center">
+                    <button class="baity-btn-skyblue baity-btn-animate" type="submit">
+                      <span>Send Message</span>
+                      <i class="fa fa-paper-plane"></i>
+                    </button>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Google Map Integration -->
+      <section class="map-section">
+        <div class="container-fluid p-0">
+          <div class="baity-map-container" data-aos="fade-up">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3312.783712984542!2d151.2173513152106!3d-33.87384798065696!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6b12ae3c5d3b3455%3A0x4a5a1a5b6b5e9b0!2s51%20Francis%20St%2C%20Darlinghurst%20NSW%202010%2C%20Australia!5e0!3m2!1sen!2sus!4v1620000000000!5m2!1sen!2sus" 
+                    width="100%" 
+                    height="450" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy"></iframe>
+            <div class="baity-map-overlay" data-aos="fade-left" data-aos-delay="300">
+              <h4>Our Location</h4>
+              <p>51 Francis Street, Darlinghurst NSW 2010, Australia</p>
+              <a href="#" class="baity-btn-outline-skyblue">Get Directions</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Modern Footer -->
+      <footer class="section baity-footer-modern">
+        <div class="container wow-outer">
+          <div class="wow fadeIn">
+            <div class="baity-footer-grid">
+              <!-- Logo & Deskripsi -->
+              <div class="baity-footer-brand">
+                <a href="index.html">
+                  <img
+                    src="images/Logo Albina Indonesia Minimalis.png"
+                    alt="Baity Indonesia"
+                    width="207"
+                    height="51"
+                  />
+                </a>
+                <p class="baity-footer-text">
+                  Baity Indonesia membantu mewujudkan masyarakat yang lebih
+                  sejahtera melalui program-program berkelanjutan.
+                </p>
+              </div>
+
+              <!-- Quick Links -->
+              <div class="baity-footer-links">
+                <h5 class="baity-footer-title">Quick Links</h5>
+                <ul class="baity-footer-nav">
+                  <li><a href="about-us.html">About Us</a></li>
+                  <li><a href="typography.html">Programs</a></li>
+                  <li><a href="contacts.html">Contact Us</a></li>
+                </ul>
+              </div>
+
+              <!-- Kontak -->
+              <div class="baity-footer-contact">
+                <h5 class="baity-footer-title">Contact Info</h5>
+                <ul class="baity-footer-contact-list">
+                  <li class="baity-address">Jl. Contoh No. 123, Jakarta</li>
+                  <li class="baity-phone">
+                    <a href="tel:+628123456789">+62 812 3456 789</a>
+                  </li>
+                  <li class="baity-email">
+                    <a href="mailto:info@baity.id">info@baity.id</a>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- Sosial Media -->
+              <div class="baity-footer-social">
+                <h5 class="baity-footer-title">Follow Us</h5>
+                <div class="baity-social-buttons">
+                  <a
+                    href="#"
+                    class="baity-social-button baity-facebook"
+                    aria-label="Facebook"
+                  >
+                    <i class="fab fa-facebook-f"></i>
+                  </a>
+                  <a
+                    href="#"
+                    class="baity-social-button baity-instagram"
+                    aria-label="Instagram"
+                  >
+                    <i class="fab fa-instagram"></i>
+                  </a>
+                  <a
+                    href="#"
+                    class="baity-social-button baity-youtube"
+                    aria-label="YouTube"
+                  >
+                    <i class="fab fa-youtube"></i>
+                  </a>
+                  <a
+                    href="#"
+                    class="baity-social-button baity-linkedin"
+                    aria-label="LinkedIn"
+                  >
+                    <i class="fab fa-linkedin-in"></i>
+                  </a>
+                </div>
+
+                <!-- Newsletter -->
+                <div class="baity-newsletter">
+                  <h6>Subscribe Newsletter</h6>
+                  <form class="baity-newsletter-form">
+                    <input type="email" placeholder="Your email" required />
+                    <button type="submit">
+                      <i class="fas fa-paper-plane"></i>
+                    </button>
+                  </form>
+                </div>
+              </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="baity-footer-copyright">
+              <p>
+                &copy; <span class="copyright-year"></span> Baity Indonesia.
+                All Rights Reserved.
+              </p>
+              <div class="baity-footer-legal">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+    
+    <div class="snackbars" id="form-output-global"></div>
+    
+    <!-- JavaScript Libraries -->
+    <script src="js/core.min.js"></script>
+    <script src="js/script.js"></script>
+    
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Initialize AOS and other scripts -->
+    <script>
+      // Initialize AOS after page load
+      document.addEventListener('DOMContentLoaded', function() {
+        // Initialize AOS
+        AOS.init({
+          duration: 800,
+          easing: 'ease-in-out',
+          once: true,
+          offset: 120,
+          delay: 100
+        });
+        
+        // Add ripple effect to buttons
+        const buttons = document.querySelectorAll('.baity-btn-skyblue');
+        buttons.forEach(button => {
+          button.addEventListener('click', function(e) {
+            let x = e.clientX - e.target.getBoundingClientRect().left;
+            let y = e.clientY - e.target.getBoundingClientRect().top;
+            
+            let ripples = document.createElement('span');
+            ripples.style.left = x + 'px';
+            ripples.style.top = y + 'px';
+            this.appendChild(ripples);
+            
+            setTimeout(() => {
+              ripples.remove();
+            }, 1000);
+          });
+        });
+
+        // Mobile Menu Toggle Functionality
+        document.getElementById("mobileMenuToggle").addEventListener("click", function() {
+          document.querySelector(".baity-header-container").classList.toggle("active");
+          document.getElementById("mobileNav").classList.toggle("active");
+        });
+        
+        // Update copyright year
+        document.querySelector('.copyright-year').textContent = new Date().getFullYear();
+        
+        // New JavaScript for additional sections
+        // Animate timeline items
+        const timelineItems = document.querySelectorAll('.baity-timeline-item');
+        timelineItems.forEach((item, index) => {
+          item.style.opacity = '0';
+          item.style.transform = 'translateX(-20px)';
+          item.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+          
+          setTimeout(() => {
+            item.style.opacity = '1';
+            item.style.transform = 'translateX(0)';
+          }, index * 200);
+        });
+        
+        // Teacher card hover effects
+        const teacherCards = document.querySelectorAll('.baity-teacher-card');
+        teacherCards.forEach(card => {
+          card.addEventListener('mouseenter', function() {
+            this.style.boxShadow = '0 15px 30px rgba(0,0,0,0.1)';
+          });
+          
+          card.addEventListener('mouseleave', function() {
+            this.style.boxShadow = '0 5px 15px rgba(0,0,0,0.05)';
+          });
+        });
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,2082 @@
+/* About Page Styles with baity- prefix to avoid conflicts */
+
+/* Header Styles */
+.baity-custom-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background-color: #2c3e50;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  height: 70px;
+  display: flex;
+  align-items: center;
+}
+
+.baity-header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.baity-header-logo img {
+  height: auto;
+  transition: transform 0.3s ease;
+}
+
+.baity-header-logo img:hover {
+  transform: scale(1.05);
+}
+
+/* Desktop Navigation */
+.baity-desktop-nav {
+  display: flex;
+}
+
+.baity-nav-list {
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.baity-nav-link {
+  color: #ecf0f1;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 16px;
+  padding: 8px 0;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.baity-nav-link:hover {
+  color: #e74c3c;
+}
+
+.baity-nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: #e74c3c;
+  transition: width 0.3s ease;
+}
+
+.baity-nav-link:hover::after {
+  width: 100%;
+}
+
+/* Register Button */
+.baity-register-btn {
+  background-color: #e74c3c;
+  color: white;
+  padding: 8px 20px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.baity-register-btn:hover {
+  background-color: #c0392b;
+  transform: translateY(-2px);
+}
+
+/* Mobile Menu Toggle */
+.baity-mobile-menu-toggle {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 30px;
+  height: 21px;
+  cursor: pointer;
+  z-index: 1001;
+}
+
+.baity-mobile-menu-toggle span {
+  display: block;
+  height: 3px;
+  width: 100%;
+  background-color: #ecf0f1;
+  transition: all 0.3s ease;
+}
+
+/* Mobile Navigation */
+.baity-mobile-nav {
+  position: fixed;
+  top: 70px;
+  left: -100%;
+  width: 80%;
+  height: calc(100vh - 70px);
+  background-color: #2c3e50;
+  transition: left 0.3s ease;
+  padding: 20px;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+}
+
+.baity-mobile-nav.active {
+  left: 0;
+}
+
+.baity-mobile-nav-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.baity-mobile-nav-list li {
+  margin-bottom: 15px;
+}
+
+.baity-mobile-nav-list a {
+  color: #ecf0f1;
+  text-decoration: none;
+  font-size: 18px;
+  display: block;
+  padding: 10px 0;
+}
+
+.baity-mobile-register-btn {
+  margin-top: 20px;
+}
+
+.baity-mobile-register-btn a {
+  display: inline-block;
+  background-color: #e74c3c;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+/* Animation for mobile menu toggle */
+.baity-header-container.active .baity-mobile-menu-toggle span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 6px);
+}
+
+.baity-header-container.active .baity-mobile-menu-toggle span:nth-child(2) {
+  opacity: 0;
+}
+
+.baity-header-container.active .baity-mobile-menu-toggle span:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -6px);
+}
+
+/* Base Styles dengan Prefix baity */
+:root {
+  --baity-primary: #2E7D32;
+  --baity-primary-light: #4CAF50;
+  --baity-secondary: #FFC107;
+  --baity-accent: #2196F3;
+  --baity-light: #F8F9FA;
+  --baity-dark: #1A2E3B;
+  --baity-text: #333333;
+  --baity-chalkboard: #2C3531;
+  --baity-chalk: #F0F0F0;
+  --baity-wall: #F5F5F5;
+  --baity-floor: #E0E0E0;
+}
+
+/* Hero Section dengan Prefix */
+.baity-islamic-preschool-hero-5 {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Classroom Background */
+.baity-classroom-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.baity-wall-texture {
+  position: absolute;
+  width: 100%;
+  height: 80%;
+  background-color: var(--baity-wall);
+  background-image: linear-gradient(rgba(0,0,0,0.02) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.baity-floor-texture {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 20%;
+  background-color: var(--baity-floor);
+  background-image: linear-gradient(90deg, rgba(0,0,0,0.05) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.baity-window-effect {
+  position: absolute;
+  top: 20%;
+  right: 5%;
+  width: 200px;
+  height: 200px;
+  background: radial-gradient(circle, rgba(173,216,230,0.3) 0%, transparent 70%);
+  border-radius: 50%;
+}
+
+.baity-hanging-lamp {
+  position: absolute;
+  top: 10%;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 3rem;
+  color: var(--baity-secondary);
+  animation: baity-glow 2s infinite alternate;
+}
+
+/* Container */
+.baity-hero-container {
+  position: relative;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  z-index: 2;
+}
+
+.baity-hero-content {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+/* Text Content */
+.baity-hero-text {
+  flex: 1;
+  max-width: 550px;
+}
+
+.baity-badge {
+  display: inline-block;
+  background-color: var(--baity-secondary);
+  color: var(--baity-dark);
+  padding: 8px 20px;
+  border-radius: 50px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  font-size: 0.9rem;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.baity-hero-title {
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--baity-dark);
+  margin-bottom: 20px;
+}
+
+.baity-hero-title span {
+  display: block;
+}
+
+.baity-title-highlight {
+  color: var(--baity-accent);
+  position: relative;
+  display: inline-block;
+}
+
+.baity-title-highlight::after {
+  content: '';
+  position: absolute;
+  bottom: 5px;
+  left: 0;
+  width: 100%;
+  height: 12px;
+  box-shadow: 0 4px 15px rgba(135, 206, 235, 0.5);
+  z-index: -1;
+  border-radius: 6px;
+}
+
+.baity-hero-description {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: var(--baity-text);
+  margin-bottom: 35px;
+}
+
+/* Features */
+.baity-hero-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 40px;
+}
+
+.baity-feature {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: white;
+  padding: 10px 20px;
+  border-radius: 50px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+.baity-feature-icon {
+  font-size: 1.2rem;
+}
+
+/* CTA Buttons */
+.baity-hero-cta {
+  display: flex;
+  gap: 15px;
+}
+
+.baity-cta-primary, .baity-cta-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px 28px;
+  border-radius: 50px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-size: 1rem;
+}
+
+.baity-cta-primary {
+  background-color: var(--baity-accent);
+  color: white;
+  box-shadow: 0 4px 15px rgba(135, 206, 235, 0.5);
+}
+
+.baity-cta-primary:hover {
+  background-color: var(--baity-accent);
+  transform: translateY(-3px);
+  box-shadow: 0 4px 15px rgba(135, 206, 235, 0.5);
+}
+
+.baity-cta-secondary {
+  background-color: white;
+  color: var(--baity-accent);
+  border: 2px solid var(--baity-accent);
+}
+
+.baity-cta-secondary:hover {
+  box-shadow: 0 4px 15px rgba(135, 206, 235, 0.5);
+  transform: translateY(-3px);
+}
+
+/* Chalkboard Visual */
+.baity-hero-visual {
+  flex: 1;
+  position: relative;
+}
+
+.baity-chalkboard-container {
+  position: relative;
+  width: 100%;
+  height: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.baity-chalkboard {
+  position: relative;
+  width: 450px;
+  height: 550px;
+  perspective: 1250px;
+  z-index: 2;
+}
+
+.baity-chalkboard-frame {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: var(--baity-chalkboard);
+  border-radius: 10px;
+  border: 15px solid #5D4037;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transform: rotateY(-10deg);
+}
+
+.baity-arabic-letters {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+.baity-letter {
+  color: var(--baity-chalk);
+  font-size: 5rem;
+  font-family: 'Amiri', serif;
+  text-align: center;
+  line-height: 1;
+  position: relative;
+}
+
+.baity-letter::after {
+  content: attr(data-letter-name);
+  position: absolute;
+  bottom: -20px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 1rem;
+  color: var(--baity-chalk);
+  opacity: 0.7;
+  font-family: 'Poppins', sans-serif;
+}
+
+.baity-alif {
+  animation: baity-fadeIn 1s ease-in-out;
+}
+
+.baity-ba {
+  animation: baity-fadeIn 1s ease-in-out 0.3s forwards;
+  opacity: 0;
+}
+
+.baity-ta {
+  animation: baity-fadeIn 1s ease-in-out 0.6s forwards;
+  opacity: 0;
+}
+
+.baity-chalk-dust {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  width: 40px;
+  height: 10px;
+  background-color: rgba(240,240,240,0.5);
+  border-radius: 50%;
+  filter: blur(3px);
+}
+
+/* Stacked Books */
+.baity-stacked-books {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  z-index: 2;
+}
+
+.baity-books-image {
+  width: 180px;
+  height: auto;
+  filter: drop-shadow(2px 4px 6px rgba(0,0,0,0.3));
+  transform: rotate(-5deg);
+  transition: transform 0.3s ease;
+}
+
+/* Floating Elements */
+.baity-floating-elements {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+}
+
+.baity-floating-element {
+  position: absolute;
+  font-size: 1.5rem;
+  opacity: 0.7;
+  animation: baity-float 8s infinite ease-in-out;
+}
+
+.baity-star {
+  top: 20%;
+  left: 10%;
+  animation-delay: 0.5s;
+}
+
+.baity-cloud {
+  top: 30%;
+  right: 15%;
+  animation-delay: 1s;
+}
+
+/* Animations */
+@keyframes baity-fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes baity-float {
+  0% { transform: translateY(0) translateX(0); }
+  50% { transform: translateY(-15px) translateX(5px); }
+  100% { transform: translateY(0) translateX(0); }
+}
+
+@keyframes baity-glow {
+  from { filter: drop-shadow(0 0 5px rgba(255,193,7,0.5)); }
+  to { filter: drop-shadow(0 0 20px rgba(255,193,7,0.8)); }
+}
+
+/* Responsive Design dengan Prefix */
+@media (max-width: 1024px) {
+  .baity-hero-content {
+    gap: 40px;
+  }
+  
+  .baity-chalkboard {
+    width: 300px;
+    height: 400px;
+  }
+  
+  .baity-letter {
+    font-size: 4rem;
+  }
+  
+  .baity-books-image {
+    width: 150px;
+  }
+}
+
+@media (max-width: 768px) {
+  .baity-hero-content {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .baity-hero-text {
+    max-width: 100%;
+  }
+  
+  .baity-hero-features {
+    justify-content: center;
+  }
+  
+  .baity-hero-cta {
+    justify-content: center;
+  }
+  
+  .baity-chalkboard-container {
+    height: 400px;
+    margin-top: 40px;
+  }
+  
+  .baity-chalkboard-frame {
+    transform: rotateY(0);
+  }
+  
+  .baity-stacked-books {
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .baity-hero-title {
+    font-size: 1.8rem;
+  }
+  
+  .baity-hero-description {
+    font-size: 1rem;
+  }
+  
+  .baity-hero-features {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .baity-feature {
+    width: fit-content;
+  }
+  
+  .baity-hero-cta {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .baity-cta-primary, .baity-cta-secondary {
+    width: 100%;
+  }
+  
+  .baity-chalkboard {
+    width: 250px;
+    height: 350px;
+  }
+  
+  .baity-letter {
+    font-size: 3rem;
+  }
+  
+  .baity-books-image {
+    width: 120px;
+  }
+}
+
+/* Base Styles dengan Prefix baity */
+:root {
+  --baity-primary: #2c7be5;
+  --baity-secondary: #87CEEB;
+  --baity-accent: #2c7be5;
+  --baity-light: #F3F8FF;
+  --baity-dark: #1a3a6e;
+  --baity-text: #4a5568;
+  --baity-white: #ffffff;
+  --baity-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Background Section */
+.baity-islamic-playful-bg {
+  background-color: var(--baity-light);
+  background-image: url('images/islamic-pattern-bg.png');
+  background-size: 40%;
+  background-blend-mode: overlay;
+  position: relative;
+  overflow: hidden;
+  padding: 4rem 0;
+}
+
+/* Islamic Card */
+.baity-islamic-card {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 20px;
+  padding: 2.5rem;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+  border-top: 5px solid var(--baity-accent);
+  position: relative;
+  z-index: 2;
+}
+
+/* Typography */
+.baity-title-arabic {
+  font-family: 'Amiri', 'Traditional Arabic', serif;
+  font-size: 3rem;
+  color: var(--baity-accent);
+  text-align: center;
+  margin-bottom: 0.5rem;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+}
+
+.baity-title-latin {
+  font-size: 2rem;
+  color: var(--baity-dark);
+  text-align: center;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+/* Divider */
+.baity-islamic-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 1.5rem 0;
+}
+
+.baity-dot {
+  width: 10px;
+  height: 10px;
+  background: var(--baity-secondary);
+  border-radius: 50%;
+  margin: 0 10px;
+}
+
+.baity-line {
+  width: 100px;
+  height: 2px;
+  background: linear-gradient(to right, var(--baity-accent), var(--baity-secondary));
+}
+
+/* Highlight Text */
+.baity-highlight {
+  color: var(--baity-accent);
+  font-weight: 600;
+  background-color: rgba(44, 123, 229, 0.1);
+  padding: 0 5px;
+  border-radius: 3px;
+}
+
+/* Features Grid */
+.baity-features-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  margin: 2rem 0;
+}
+
+.baity-feature-box {
+  background: rgba(255, 255, 255, 0.8);
+  padding: 1.5rem;
+  border-radius: 12px;
+  text-align: center;
+  transition: all 0.3s ease;
+  border-bottom: 3px solid rgba(44, 123, 229, 0.3);
+  backdrop-filter: blur(5px);
+}
+
+.baity-feature-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  border-color: var(--baity-accent);
+  background: rgba(255, 255, 255, 0.95);
+}
+
+.baity-feature-icon {
+  font-size: 2rem;
+  color: var(--baity-accent);
+  margin-bottom: 1rem;
+}
+
+.baity-feature-box h5 {
+  color: var(--baity-dark);
+  margin-bottom: 0.5rem;
+}
+
+.baity-feature-box p {
+  color: var(--baity-text);
+  font-size: 0.9rem;
+}
+
+/* Buttons */
+.baity-action-buttons {
+  display: flex;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.baity-islamic-btn {
+  background: linear-gradient(135deg, var(--baity-accent) 0%, #4d9ef9 100%);
+  color: var(--baity-white);
+  border: none;
+  padding: 12px 25px;
+  border-radius: 50px;
+  font-weight: 600;
+  margin-right: 1rem;
+  transition: all 0.3s ease;
+  box-shadow: var(--baity-shadow);
+}
+
+.baity-islamic-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 7px 20px rgba(44, 123, 229, 0.4);
+}
+
+.baity-islamic-btn-outline {
+  border: 2px solid var(--baity-accent);
+  color: var(--baity-accent);
+  padding: 10px 20px;
+  border-radius: 50px;
+  font-weight: 600;
+  background: transparent;
+  transition: all 0.3s ease;
+}
+
+.baity-islamic-btn-outline:hover {
+  background: rgba(44, 123, 229, 0.1);
+  transform: translateY(-3px);
+}
+
+/* Gallery Styles */
+.baity-islamic-gallery {
+  position: relative;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.baity-main-image {
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+  margin-bottom: 1rem;
+  position: relative;
+  transition: all 0.5s ease;
+}
+
+.baity-main-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: transform 0.5s ease;
+}
+
+.baity-main-image:hover img {
+  transform: scale(1.03);
+}
+
+.baity-gallery-caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(44, 123, 229, 0.85);
+  color: white;
+  padding: 1rem;
+  text-align: center;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.baity-gallery-thumbnails {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  padding: 0.5rem;
+}
+
+.baity-thumb {
+  width: 80px;
+  height: 80px;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  border: 3px solid transparent;
+  transition: all 0.3s;
+  position: relative;
+}
+
+.baity-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.baity-thumb:hover, 
+.baity-thumb.active {
+  border-color: var(--baity-accent);
+  transform: scale(1.1);
+}
+
+.baity-thumb:hover img {
+  transform: scale(1.1);
+}
+
+/* Floating Decor */
+.baity-floating-decor {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.baity-islamic-pattern {
+  position: absolute;
+  opacity: 0.15;
+  background-size: contain;
+  background-repeat: no-repeat;
+  z-index: -1;
+}
+
+.baity-pattern-1 {
+  top: 10%;
+  left: 5%;
+  width: 150px;
+  height: 150px;
+  background-image: url('images/arabesque-pattern.png');
+  animation: baity-float 6s ease-in-out infinite;
+}
+
+.baity-pattern-2 {
+  bottom: 10%;
+  right: 5%;
+  width: 200px;
+  height: 200px;
+  background-image: url('images/islamic-geometric.png');
+  animation: baity-float 8s ease-in-out infinite reverse;
+}
+
+.baity-floating-hijab {
+  position: absolute;
+  top: 20%;
+  right: 10%;
+  animation: baity-float 5s ease-in-out infinite 1s;
+  filter: drop-shadow(0 5px 10px rgba(0,0,0,0.1));
+}
+
+/* Interactive Dua Popin */
+.baity-dua-popin {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background: var(--baity-white);
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  padding: 1.5rem;
+  max-width: 300px;
+  z-index: 1000;
+  border-top: 5px solid var(--baity-accent);
+  transform: translateY(20px);
+  opacity: 0;
+  transition: all 0.3s ease;
+}
+
+.baity-dua-content {
+  position: relative;
+}
+
+.baity-close-dua {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  background: var(--baity-accent);
+  color: var(--baity-white);
+  border: none;
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.baity-close-dua:hover {
+  transform: rotate(90deg);
+}
+
+.baity-arabic {
+  font-family: 'Amiri', serif;
+  font-size: 1.5rem;
+  text-align: center;
+  margin: 1rem 0;
+  color: var(--baity-accent);
+  line-height: 1.6;
+}
+
+/* Animations */
+@keyframes baity-float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+  100% { transform: translateY(0); }
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .baity-features-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .baity-action-buttons {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .baity-islamic-btn, 
+  .baity-islamic-btn-outline {
+    margin-right: 0;
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .baity-islamic-card {
+    padding: 1.5rem;
+  }
+  
+  .baity-title-arabic {
+    font-size: 2.5rem;
+  }
+  
+  .baity-title-latin {
+    font-size: 1.75rem;
+  }
+  
+  .baity-feature-box {
+    padding: 1rem;
+  }
+  
+  .baity-floating-hijab {
+    display: none;
+  }
+}
+
+@media (max-width: 576px) {
+  .baity-islamic-card {
+    padding: 1rem;
+  }
+  
+  .baity-gallery-thumbnails {
+    flex-wrap: wrap;
+  }
+  
+  .baity-thumb {
+    width: 60px;
+    height: 60px;
+  }
+}
+
+
+/* Team Section */
+.baity-bg-sky-light {
+  background: linear-gradient(135deg, #f0f8ff 0%, #e6f2ff 100%);
+}
+
+.baity-team-section {
+  padding: 80px 0;
+  position: relative;
+}
+
+.baity-team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.baity-team-member {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(52, 152, 219, 0.1);
+  transition: all 0.3s ease;
+}
+
+.baity-team-member:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(52, 152, 219, 0.2);
+}
+
+.baity-member-image {
+  position: relative;
+  height: 320px;
+  overflow: hidden;
+}
+
+.baity-member-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s;
+}
+
+.baity-team-member:hover .baity-member-image img {
+  transform: scale(1.05);
+}
+
+.baity-image-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(52, 152, 219, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.baity-team-member:hover .baity-image-overlay {
+  opacity: 1;
+}
+
+.baity-btn-view-profile {
+  background: white;
+  color: #3498db;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 50px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.baity-btn-view-profile:hover {
+  background: #2980b9;
+  color: white;
+  transform: translateY(-3px);
+}
+
+.baity-member-info {
+  padding: 25px;
+  text-align: center;
+}
+
+.baity-member-info h3 {
+  font-size: 1.4rem;
+  color: #2c3e50;
+  margin-bottom: 5px;
+}
+
+.baity-member-info p {
+  color: #3498db;
+  margin-bottom: 15px;
+  font-weight: 500;
+}
+
+.baity-social-links {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.baity-social-links a {
+  color: #3498db;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  border: 1px solid #3498db;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s;
+}
+
+.baity-social-links a:hover {
+  background: #3498db;
+  color: white;
+}
+
+/* Team Modal */
+.baity-team-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s;
+}
+
+.baity-team-modal.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+.baity-team-modal .baity-modal-content {
+  background: white;
+  width: 90%;
+  max-width: 800px;
+  border-radius: 15px;
+  padding: 30px;
+  position: relative;
+  transform: scale(0.9);
+  transition: all 0.3s;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.baity-team-modal.active .baity-modal-content {
+  transform: scale(1);
+}
+
+/* Footer Styles */
+.baity-footer-modern {
+  background: linear-gradient(135deg, #2c3e50, #34495e);
+  color: #ecf0f1;
+  padding: 60px 0 30px;
+}
+
+.baity-footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 40px;
+  margin-bottom: 50px;
+}
+
+.baity-footer-brand img {
+  margin-bottom: 20px;
+}
+
+.baity-footer-text {
+  color: #bdc3c7;
+  line-height: 1.6;
+  margin-top: 15px;
+}
+
+.baity-footer-title {
+  color: #fff;
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  position: relative;
+  padding-bottom: 10px;
+}
+
+.baity-footer-title::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 50px;
+  height: 2px;
+  background: #e74c3c;
+}
+
+.baity-footer-nav li,
+.baity-footer-contact-list li {
+  margin-bottom: 12px;
+}
+
+.baity-footer-nav a,
+.baity-footer-contact-list a {
+  color: #bdc3c7;
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+
+.baity-footer-nav a:hover,
+.baity-footer-contact-list a:hover {
+  color: #e74c3c;
+  transform: translateX(5px);
+}
+
+.baity-footer-contact-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.baity-footer-contact-list li::before {
+  font-family: "Font Awesome 5 Free";
+  font-weight: 900;
+  color: #e74c3c;
+}
+
+.baity-address::before {
+  content: "\f3c5";
+}
+
+.baity-phone::before {
+  content: "\f095";
+}
+
+.baity-email::before {
+  content: "\f0e0";
+}
+
+.baity-social-buttons {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.baity-social-button {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.baity-facebook {
+  background: #3b5998;
+}
+.baity-instagram {
+  background: #e4405f;
+}
+.baity-youtube {
+  background: #cd201f;
+}
+.baity-linkedin {
+  background: #0077b5;
+}
+
+.baity-social-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.baity-newsletter-form {
+  display: flex;
+  margin-top: 15px;
+}
+
+.baity-newsletter-form input {
+  flex: 1;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 4px 0 0 4px;
+}
+
+.baity-newsletter-form button {
+  background: #e74c3c;
+  color: white;
+  border: none;
+  padding: 0 15px;
+  border-radius: 0 4px 4px 0;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.baity-newsletter-form button:hover {
+  background: #c0392b;
+}
+
+.baity-footer-copyright {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.baity-footer-copyright p {
+  color: #bdc3c7;
+  margin: 0;
+}
+
+.baity-footer-legal a {
+  color: #bdc3c7;
+  margin-left: 20px;
+  transition: color 0.3s ease;
+}
+
+.baity-footer-legal a:hover {
+  color: #e74c3c;
+  text-decoration: none;
+}
+
+/* Responsive Styles */
+@media (max-width: 992px) {
+  .baity-desktop-nav,
+  .baity-desktop-register-btn {
+    display: none;
+  }
+
+  .baity-mobile-menu-toggle {
+    display: flex;
+  }
+  
+  .baity-features-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .baity-floating-hijab {
+    display: none;
+  }
+  
+  .baity-action-buttons {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .baity-islamic-btn, .baity-islamic-btn-outline {
+    margin-right: 0;
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .baity-hero-content {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .baity-hero-text {
+    max-width: 100%;
+  }
+  
+  .baity-hero-features {
+    justify-content: center;
+  }
+  
+  .baity-hero-cta {
+    justify-content: center;
+  }
+  
+  .baity-chalkboard-container {
+    height: 400px;
+    margin-top: 40px;
+  }
+  
+  .baity-chalkboard-frame {
+    transform: rotateY(0);
+  }
+  
+  .baity-stacked-books {
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 10px;
+  }
+  
+  .baity-islamic-card {
+    padding: 1.5rem;
+  }
+  
+  .baity-title-arabic {
+    font-size: 2.5rem;
+  }
+  
+  .baity-title-latin {
+    font-size: 1.75rem;
+  }
+  
+  .baity-feature-box {
+    padding: 1rem;
+  }
+  
+  .baity-vision-card {
+    flex-direction: column;
+    text-align: center;
+    padding: 30px 20px;
+  }
+  
+  .baity-vision-icon {
+    margin-right: 0;
+    margin-bottom: 20px;
+  }
+  
+  .baity-vision-card::before {
+    width: 100%;
+    height: 5px;
+  }
+  
+  .baity-mission-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .baity-section-title {
+    font-size: 2rem;
+  }
+  
+  .baity-team-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .baity-member-image {
+    height: 250px;
+  }
+  
+  .baity-footer-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .baity-footer-copyright {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
+
+  .baity-footer-legal a {
+    margin: 0 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .baity-hero-title {
+    font-size: 1.8rem;
+  }
+  
+  .baity-hero-description {
+    font-size: 1rem;
+  }
+  
+  .baity-hero-features {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .baity-feature {
+    width: fit-content;
+  }
+  
+  .baity-hero-cta {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .baity-cta-primary, .baity-cta-secondary {
+    width: 100%;
+  }
+  
+  .baity-chalkboard {
+    width: 250px;
+    height: 350px;
+  }
+  
+  .baity-letter {
+    font-size: 3rem;
+  }
+  
+  .baity-books-image {
+    width: 120px;
+  }
+}
+
+      /* Organizational Structure Section */
+      .baity-structure-section {
+        padding: 80px 0;
+        background-color: #f9f9f9;
+      }
+
+      .baity-structure-diagram {
+        max-width: 800px;
+        margin: 0 auto;
+        position: relative;
+      }
+
+      .baity-structure-top {
+        text-align: center;
+        margin-bottom: 30px;
+      }
+
+      .baity-main-item {
+        background: white;
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        display: inline-block;
+      }
+
+      .baity-main-item .baity-item-icon {
+        font-size: 2.5rem;
+        color: #8e44ad;
+        margin-bottom: 15px;
+      }
+
+      .baity-main-item h3 {
+        font-family: 'Amiri', serif;
+        font-size: 1.5rem;
+        color: #2c3e50;
+      }
+
+      .baity-structure-line {
+        height: 40px;
+        width: 2px;
+        background: #8e44ad;
+        margin: 0 auto;
+      }
+
+      .baity-structure-middle {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 30px;
+        margin-top: 30px;
+      }
+
+      .baity-structure-item {
+        background: white;
+        padding: 25px;
+        border-radius: 10px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        flex: 1;
+        min-width: 250px;
+        text-align: center;
+      }
+
+      .baity-structure-item .baity-item-icon {
+        font-size: 2rem;
+        color: #8e44ad;
+        margin-bottom: 15px;
+      }
+
+      .baity-structure-item h4 {
+        font-family: 'Amiri', serif;
+        font-size: 1.3rem;
+        margin-bottom: 15px;
+        color: #2c3e50;
+      }
+
+      .baity-structure-item ul {
+        text-align: left;
+        padding-left: 20px;
+      }
+
+      .baity-structure-item li {
+        margin-bottom: 8px;
+        color: #7f8c8d;
+      }
+
+      /* Mushlih vs Sholih Section */
+      .baity-mushlih-section {
+        padding: 80px 0;
+        background-color: white;
+      }
+
+      .baity-mushlih-quote {
+        max-width: 800px;
+        margin: 0 auto 50px;
+        text-align: center;
+      }
+
+      .baity-mushlih-quote blockquote {
+        font-family: 'Amiri', serif;
+        font-size: 1.5rem;
+        color: #2c3e50;
+        padding: 20px;
+        border-left: 4px solid #8e44ad;
+        background: #f9f9f9;
+        border-radius: 5px;
+      }
+
+      .baity-mushlih-quote footer {
+        font-size: 1rem;
+        margin-top: 15px;
+        color: #7f8c8d;
+      }
+
+      .baity-mushlih-comparison {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 30px;
+        max-width: 900px;
+        margin: 0 auto 50px;
+      }
+
+      .baity-comparison-item {
+        flex: 1;
+        min-width: 300px;
+        padding: 30px;
+        border-radius: 10px;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .baity-mushlih-item {
+        background: linear-gradient(135deg, #8e44ad 0%, #3498db 100%);
+        color: white;
+      }
+
+      .baity-sholih-item {
+        background: #f1f1f1;
+        color: #2c3e50;
+      }
+
+      .baity-item-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 20px;
+      }
+
+      .baity-item-header h3 {
+        font-family: 'Amiri', serif;
+        font-size: 1.8rem;
+      }
+
+      .baity-item-header .baity-item-icon {
+        font-size: 2rem;
+      }
+
+      .baity-mushlih-item .baity-item-features li {
+        margin-bottom: 15px;
+        position: relative;
+        padding-left: 30px;
+      }
+
+      .baity-mushlih-item .baity-item-features li i {
+        position: absolute;
+        left: 0;
+        top: 2px;
+      }
+
+      .baity-sholih-item .baity-item-features li {
+        margin-bottom: 15px;
+        position: relative;
+        padding-left: 30px;
+      }
+
+      .baity-sholih-item .baity-item-features li i {
+        position: absolute;
+        left: 0;
+        top: 2px;
+        color: #8e44ad;
+      }
+
+      .baity-mushlih-verse {
+        max-width: 800px;
+        margin: 0 auto;
+        text-align: center;
+        background: #f9f9f9;
+        padding: 30px;
+        border-radius: 10px;
+      }
+
+      .baity-verse-arabic {
+        font-family: 'Amiri', serif;
+        font-size: 1.8rem;
+        color: #2c3e50;
+        margin-bottom: 20px;
+        line-height: 1.6;
+      }
+
+      .baity-verse-translation {
+        font-size: 1.1rem;
+        color: #7f8c8d;
+      }
+
+      .baity-verse-reference {
+        font-style: italic;
+        margin-top: 10px;
+      }
+
+      /* Education Stages Section */
+      .baity-stages-section {
+        padding: 80px 0;
+        background-color: #f9f9f9;
+      }
+
+      .baity-stages-timeline {
+        max-width: 800px;
+        margin: 0 auto 50px;
+        position: relative;
+      }
+
+      .baity-timeline-progress {
+        position: absolute;
+        left: 30px;
+        top: 0;
+        bottom: 0;
+        width: 4px;
+        background: #8e44ad;
+        z-index: 1;
+      }
+
+      .baity-timeline-item {
+        display: flex;
+        margin-bottom: 40px;
+        position: relative;
+        z-index: 2;
+      }
+
+      .baity-timeline-point {
+        width: 60px;
+        height: 60px;
+        background: white;
+        border: 4px solid #8e44ad;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 30px;
+        flex-shrink: 0;
+        position: relative;
+      }
+
+      .baity-timeline-point::after {
+        content: '';
+        position: absolute;
+        width: 30px;
+        height: 30px;
+        background: #8e44ad;
+        border-radius: 50%;
+      }
+
+      .baity-timeline-content {
+        background: white;
+        padding: 25px;
+        border-radius: 10px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        flex-grow: 1;
+      }
+
+      .baity-timeline-content h3 {
+        font-family: 'Amiri', serif;
+        font-size: 1.5rem;
+        color: #8e44ad;
+        margin-bottom: 5px;
+      }
+
+      .baity-timeline-content h4 {
+        font-size: 1.1rem;
+        color: #7f8c8d;
+        margin-bottom: 15px;
+      }
+
+      .baity-timeline-content ul {
+        padding-left: 20px;
+      }
+
+      .baity-timeline-content li {
+        margin-bottom: 8px;
+        color: #2c3e50;
+      }
+
+      .baity-stages-hadith {
+        max-width: 700px;
+        margin: 0 auto;
+        text-align: center;
+      }
+
+      .baity-stages-hadith blockquote {
+        font-family: 'Amiri', serif;
+        font-size: 1.3rem;
+        color: #2c3e50;
+        padding: 20px;
+        background: white;
+        border-radius: 10px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+      }
+
+      .baity-stages-hadith footer {
+        font-size: 0.9rem;
+        margin-top: 15px;
+        color: #7f8c8d;
+      }
+
+      /* Methodology Section */
+      .baity-methodology-section {
+        padding: 80px 0;
+        background-color: white;
+      }
+
+      .baity-methodology-steps {
+        max-width: 600px;
+        margin: 0 auto 50px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .baity-step-item {
+        background: white;
+        border: 2px solid #8e44ad;
+        border-radius: 10px;
+        padding: 25px;
+        width: 100%;
+        margin-bottom: 20px;
+        position: relative;
+        display: flex;
+        align-items: center;
+      }
+
+      .baity-step-number {
+        width: 50px;
+        height: 50px;
+        background: #8e44ad;
+        color: white;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.5rem;
+        font-weight: bold;
+        margin-right: 20px;
+        flex-shrink: 0;
+      }
+
+      .baity-step-content {
+        flex-grow: 1;
+      }
+
+      .baity-step-content h3 {
+        font-family: 'Amiri', serif;
+        font-size: 1.5rem;
+        color: #8e44ad;
+        margin-bottom: 5px;
+      }
+
+      .baity-step-content p {
+        color: #7f8c8d;
+      }
+
+      .baity-step-icon {
+        font-size: 2rem;
+        color: #8e44ad;
+        margin-left: 20px;
+      }
+
+      .baity-step-arrow {
+        font-size: 1.5rem;
+        color: #8e44ad;
+        margin: 10px 0;
+      }
+
+      .baity-methodology-warning {
+        max-width: 700px;
+        margin: 0 auto;
+        display: flex;
+        background: #fff8e1;
+        padding: 20px;
+        border-radius: 10px;
+        border-left: 5px solid #f39c12;
+      }
+
+      .baity-warning-icon {
+        font-size: 2rem;
+        color: #f39c12;
+        margin-right: 20px;
+      }
+
+      .baity-warning-content {
+        flex-grow: 1;
+      }
+
+      .baity-warning-content p {
+        color: #2c3e50;
+        margin: 0;
+      }
+
+      /* Sanad Teachers Section */
+      .baity-teachers-section {
+        padding: 80px 0;
+        background-color: #f9f9f9;
+      }
+
+      .baity-sanad-chain {
+        max-width: 1000px;
+        margin: 0 auto 50px;
+        position: relative;
+      }
+
+      .baity-chain-container {
+        display: flex;
+        overflow-x: auto;
+        padding-bottom: 30px;
+        scrollbar-width: thin;
+        scrollbar-color: #8e44ad #f1f1f1;
+      }
+
+      .baity-chain-container::-webkit-scrollbar {
+        height: 8px;
+      }
+
+      .baity-chain-container::-webkit-scrollbar-track {
+        background: #f1f1f1;
+        border-radius: 10px;
+      }
+
+      .baity-chain-container::-webkit-scrollbar-thumb {
+        background: #8e44ad;
+        border-radius: 10px;
+      }
+
+      .baity-chain-generation {
+        min-width: 200px;
+        background: white;
+        padding: 20px;
+        margin-right: 20px;
+        border-radius: 10px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        text-align: center;
+        position: relative;
+      }
+
+      .baity-chain-generation h3 {
+        font-family: 'Amiri', serif;
+        font-size: 1.3rem;
+        color: #8e44ad;
+        margin-bottom: 10px;
+      }
+
+      .baity-chain-generation p {
+        font-size: 0.9rem;
+        color: #7f8c8d;
+      }
+
+      .baity-chain-connector {
+        height: 3px;
+        background: linear-gradient(90deg, #8e44ad, #3498db);
+        margin: 0 20px;
+        border-radius: 3px;
+      }
+
+      .baity-teacher-list {
+        max-width: 800px;
+        margin: 0 auto;
+      }
+
+      .baity-teacher-card {
+        display: flex;
+        background: white;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        margin-bottom: 30px;
+      }
+
+      .baity-teacher-image {
+        width: 150px;
+        flex-shrink: 0;
+      }
+
+      .baity-teacher-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .baity-teacher-details {
+        padding: 20px;
+        flex-grow: 1;
+      }
+
+      .baity-teacher-details h3 {
+        font-family: 'Amiri', serif;
+        font-size: 1.5rem;
+        color: #2c3e50;
+        margin-bottom: 10px;
+      }
+
+      .baity-teacher-sanad {
+        font-size: 0.9rem;
+        color: #8e44ad;
+        margin-bottom: 10px;
+        font-style: italic;
+      }
+
+      .baity-teacher-bio {
+        color: #7f8c8d;
+      }
+
+      /* Responsive Styles */
+      @media (max-width: 768px) {
+        .baity-structure-middle {
+          flex-direction: column;
+        }
+        
+        .baity-timeline-item {
+          flex-direction: column;
+        }
+        
+        .baity-timeline-point {
+          margin-right: 0;
+          margin-bottom: 20px;
+        }
+        
+        .baity-teacher-card {
+          flex-direction: column;
+        }
+        
+        .baity-teacher-image {
+          width: 100%;
+          height: 200px;
+        }
+      }
+
+      .ie-panel {
+        display: none;
+        background: #212121;
+        padding: 10px 0;
+        box-shadow: 3px 3px 5px 0 rgba(0,0,0,.3);
+        clear: both;
+        text-align:center;
+        position: relative;
+        z-index: 1;
+      }
+      html.ie-10 .ie-panel, html.lt-ie-10 .ie-panel {display: block;}

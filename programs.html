@@ -1,0 +1,944 @@
+<!DOCTYPE html>
+<html class="wide wow-animation" lang="id">
+  <head>
+    <title>Albina Preschool - Sekolah Tingkat PAUD & TKB di Jakarta Timur</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="description" content="Albina Preschool adalah Sekolah Pendidikan Tingkat PAUD & TKB di Albina Indonesia Jakarta Timur. Albina Preschool Membangun Generasi Qur'ani Sejak Dini.">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="images/favicon.png" type="image/x-icon">
+    
+    <!-- Fonts -->
+    <link rel="stylesheet" type="text/css" href="//fonts.googleapis.com/css?family=Poppins:300,300i,400,500,600,700,800,900,900i%7CRoboto:400%7CRubik:100,400,700">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/fonts.css">
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    
+    <style>
+      .ie-panel {
+        display: none;
+        background: #212121;
+        padding: 10px 0;
+        box-shadow: 3px 3px 5px 0 rgba(0,0,0,.3);
+        clear: both;
+        text-align: center;
+        position: relative;
+        z-index: 1;
+      }
+      html.ie-10 .ie-panel, html.lt-ie-10 .ie-panel {
+        display: block;
+      }
+      
+      /* Header Styles */
+      body {
+        padding-top: 70px; /* Sesuai dengan tinggi header */
+      }
+      
+      .custom-header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 1000;
+        background-color: #2c3e50;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        height: 70px;
+        display: flex;
+        align-items: center;
+      }
+      
+      .header-container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        max-width: 1200px;
+        width: 100%;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+      
+      /* Logo */
+      .header-logo img {
+        height: auto;
+        transition: transform 0.3s ease;
+        width: 180px;
+      }
+      
+      .header-logo img:hover {
+        transform: scale(1.05);
+      }
+      
+      /* Navigation */
+      .desktop-nav {
+        display: flex;
+      }
+      
+      .nav-list {
+        display: flex;
+        gap: 25px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+      
+      .nav-link {
+        color: #ecf0f1;
+        text-decoration: none;
+        font-weight: 500;
+        font-size: 16px;
+        padding: 8px 0;
+        position: relative;
+        transition: color 0.3s ease;
+      }
+      
+      .nav-link:hover {
+        color: #e74c3c;
+      }
+      
+      .nav-link::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 0;
+        height: 2px;
+        background-color: #e74c3c;
+        transition: width 0.3s ease;
+      }
+      
+      .nav-link:hover::after {
+        width: 100%;
+      }
+      
+      /* Register Button */
+      .register-btn {
+        background-color: #e74c3c;
+        color: white;
+        padding: 8px 20px;
+        border-radius: 4px;
+        text-decoration: none;
+        font-weight: 500;
+        transition: all 0.3s ease;
+      }
+      
+      .register-btn:hover {
+        background-color: #c0392b;
+        transform: translateY(-2px);
+      }
+      
+      /* Mobile Menu */
+      .mobile-menu-toggle {
+        display: none;
+        flex-direction: column;
+        justify-content: space-between;
+        width: 30px;
+        height: 21px;
+        cursor: pointer;
+        z-index: 1001;
+      }
+      
+      .mobile-menu-toggle span {
+        display: block;
+        height: 3px;
+        width: 100%;
+        background-color: #ecf0f1;
+        transition: all 0.3s ease;
+      }
+      
+      .mobile-nav {
+        position: fixed;
+        top: 70px;
+        left: -100%;
+        width: 80%;
+        height: calc(100vh - 70px);
+        background-color: #2c3e50;
+        transition: left 0.3s ease;
+        padding: 20px;
+        box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+        z-index: 1000;
+      }
+      
+      .mobile-nav.active {
+        left: 0;
+      }
+      
+      .mobile-nav-list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+      
+      .mobile-nav-list li {
+        margin-bottom: 15px;
+      }
+      
+      .mobile-nav-list a {
+        color: #ecf0f1;
+        text-decoration: none;
+        font-size: 18px;
+        display: block;
+        padding: 10px 0;
+      }
+      
+      .mobile-register-btn {
+        margin-top: 20px;
+      }
+      
+      .mobile-register-btn a {
+        display: inline-block;
+        background-color: #e74c3c;
+        color: white;
+        padding: 10px 20px;
+        border-radius: 4px;
+        text-decoration: none;
+      }
+      
+      /* Responsive */
+      @media (max-width: 992px) {
+        .desktop-nav,
+        .desktop-register-btn {
+          display: none;
+        }
+        
+        .mobile-menu-toggle {
+          display: flex;
+        }
+      }
+      
+      /* Animation for mobile menu toggle */
+      .header-container.active .mobile-menu-toggle span:nth-child(1) {
+        transform: rotate(45deg) translate(5px, 6px);
+      }
+      
+      .header-container.active .mobile-menu-toggle span:nth-child(2) {
+        opacity: 0;
+      }
+      
+      .header-container.active .mobile-menu-toggle span:nth-child(3) {
+        transform: rotate(-45deg) translate(5px, -6px);
+      }
+      
+      /* Hero Section */
+      .hero-section {
+        background: linear-gradient(135deg, #2c3e50, #34495e);
+        color: white;
+        padding: 100px 0;
+        position: relative;
+        overflow: hidden;
+      }
+      
+      .hero-content {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+      
+      .hero-text {
+        flex: 1;
+        padding-right: 40px;
+      }
+      
+      .hero-image {
+        flex: 1;
+        text-align: center;
+      }
+      
+      .hero-image img {
+        max-width: 100%;
+        height: auto;
+        border-radius: 10px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+      }
+      
+      .hero-title {
+        font-size: 2.5rem;
+        font-weight: 700;
+        margin-bottom: 20px;
+        line-height: 1.2;
+      }
+      
+      .hero-subtitle {
+        font-size: 1.2rem;
+        margin-bottom: 30px;
+        opacity: 0.9;
+      }
+      
+      .hero-btn {
+        background-color: #e74c3c;
+        color: white;
+        padding: 12px 30px;
+        border-radius: 4px;
+        text-decoration: none;
+        font-weight: 600;
+        display: inline-block;
+        transition: all 0.3s ease;
+      }
+      
+      .hero-btn:hover {
+        background-color: #c0392b;
+        transform: translateY(-3px);
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+      }
+      
+      /* Program Section */
+      .program-section {
+        padding: 80px 0;
+        background-color: #f9f9f9;
+      }
+      
+      .section-title {
+        text-align: center;
+        margin-bottom: 50px;
+      }
+      
+      .section-title h2 {
+        font-size: 2rem;
+        color: #2c3e50;
+        margin-bottom: 15px;
+      }
+      
+      .section-title p {
+        color: #7f8c8d;
+        max-width: 700px;
+        margin: 0 auto;
+      }
+      
+      .program-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 30px;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+      
+      .program-card {
+        background-color: white;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+      
+      .program-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+      }
+      
+      .program-icon {
+        height: 80px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 2.5rem;
+        color: white;
+      }
+      
+      .program-content {
+        padding: 25px;
+      }
+      
+      .program-content h3 {
+        font-size: 1.3rem;
+        margin-bottom: 15px;
+        color: #2c3e50;
+      }
+      
+      .program-content p {
+        color: #7f8c8d;
+        line-height: 1.6;
+      }
+      
+      /* Fasilitas Section */
+      .facility-section {
+        padding: 80px 0;
+        background-color: white;
+      }
+      
+      .facility-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 30px;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+      
+      .facility-card {
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+      }
+      
+      .facility-image {
+        height: 200px;
+        overflow: hidden;
+      }
+      
+      .facility-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.5s ease;
+      }
+      
+      .facility-card:hover .facility-image img {
+        transform: scale(1.1);
+      }
+      
+      .facility-content {
+        padding: 20px;
+        background-color: white;
+      }
+      
+      .facility-content h3 {
+        font-size: 1.2rem;
+        color: #2c3e50;
+        margin-bottom: 10px;
+      }
+      
+      /* CTA Section */
+      .cta-section {
+        padding: 100px 0;
+        background: linear-gradient(135deg, #2c3e50, #34495e);
+        color: white;
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+      }
+      
+      .cta-content {
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+      
+      .cta-title {
+        font-size: 2rem;
+        margin-bottom: 20px;
+      }
+      
+      .cta-text {
+        font-size: 1.1rem;
+        margin-bottom: 30px;
+        opacity: 0.9;
+      }
+      
+      .cta-btn {
+        background-color: #e74c3c;
+        color: white;
+        padding: 15px 40px;
+        border-radius: 4px;
+        text-decoration: none;
+        font-weight: 600;
+        display: inline-block;
+        transition: all 0.3s ease;
+        font-size: 1.1rem;
+      }
+      
+      .cta-btn:hover {
+        background-color: #c0392b;
+        transform: translateY(-3px);
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+      }
+      
+      /* Footer */
+      .footer {
+        background-color: #2c3e50;
+        color: #ecf0f1;
+        padding: 60px 0 30px;
+      }
+      
+      .footer-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+      
+      .footer-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 40px;
+        margin-bottom: 50px;
+      }
+      
+      .footer-logo img {
+        margin-bottom: 20px;
+        width: 180px;
+      }
+      
+      .footer-about p {
+        color: #bdc3c7;
+        line-height: 1.6;
+        margin-top: 15px;
+      }
+      
+      .footer-title {
+        color: #fff;
+        font-size: 1.2rem;
+        font-weight: 600;
+        margin-bottom: 20px;
+        position: relative;
+        padding-bottom: 10px;
+      }
+      
+      .footer-title::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        width: 50px;
+        height: 2px;
+        background: #e74c3c;
+      }
+      
+      .footer-links ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+      
+      .footer-links li {
+        margin-bottom: 12px;
+      }
+      
+      .footer-links a {
+        color: #bdc3c7;
+        transition: all 0.3s ease;
+        display: inline-block;
+        text-decoration: none;
+      }
+      
+      .footer-links a:hover {
+        color: #e74c3c;
+        transform: translateX(5px);
+      }
+      
+      .footer-contact ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+      
+      .footer-contact li {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 12px;
+      }
+      
+      .footer-contact i {
+        color: #e74c3c;
+        font-size: 1.2rem;
+      }
+      
+      .footer-social .social-icons {
+        display: flex;
+        gap: 15px;
+        margin-bottom: 25px;
+      }
+      
+      .social-icon {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-size: 1.2rem;
+        transition: all 0.3s ease;
+        text-decoration: none;
+      }
+      
+      .social-icon.facebook {
+        background: #3b5998;
+      }
+      
+      .social-icon.instagram {
+        background: #e4405f;
+      }
+      
+      .social-icon.youtube {
+        background: #cd201f;
+      }
+      
+      .social-icon:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+      }
+      
+      .footer-bottom {
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        padding-top: 30px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+      }
+      
+      .footer-bottom p {
+        color: #bdc3c7;
+        margin: 0;
+      }
+      
+      .footer-legal a {
+        color: #bdc3c7;
+        margin-left: 20px;
+        transition: color 0.3s ease;
+        text-decoration: none;
+      }
+      
+      .footer-legal a:hover {
+        color: #e74c3c;
+      }
+      
+      /* Responsive */
+      @media (max-width: 768px) {
+        .hero-content {
+          flex-direction: column;
+          text-align: center;
+        }
+        
+        .hero-text {
+          padding-right: 0;
+          margin-bottom: 40px;
+        }
+        
+        .hero-title {
+          font-size: 2rem;
+        }
+        
+        .footer-grid {
+          grid-template-columns: 1fr;
+          gap: 30px;
+        }
+        
+        .footer-bottom {
+          flex-direction: column;
+          text-align: center;
+          gap: 15px;
+        }
+        
+        .footer-legal a {
+          margin: 0 10px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="ie-panel"><a href="http://windows.microsoft.com/en-US/internet-explorer/"><img src="images/ie8-panel/warning_bar_0000_us.jpg" height="42" width="820" alt="You are using an outdated browser. For a faster, safer browsing experience, upgrade for free today."></a></div>
+    <div class="preloader">
+      <div class="preloader-body">
+        <div class="cssload-container">
+          <div class="cssload-speeding-wheel"></div>
+        </div>
+        <p>Loading...</p>
+      </div>
+    </div>
+    
+    <div class="page">
+      <!-- Page Header-->
+      <header class="custom-header">
+        <div class="header-container">
+          <!-- Logo -->
+          <div class="header-logo">
+            <a href="index.html">
+              <img
+                src="images/Logo Albina Indonesia Minimalis.png"
+                alt="Albina Indonesia"
+                width="180"
+              />
+            </a>
+          </div>
+
+          <!-- Desktop Navigation -->
+          <nav class="desktop-nav">
+            <ul class="nav-list">
+              <li class="nav-item">
+                <a href="index.html" class="nav-link">Home</a>
+              </li>
+              <li class="nav-item">
+                <a href="about-us.html" class="nav-link">About Us</a>
+              </li>
+              <li class="nav-item">
+                <a href="typography.html" class="nav-link">Programs</a>
+              </li>
+              <li class="nav-item">
+                <a href="contacts.html" class="nav-link">Contact</a>
+              </li>
+            </ul>
+          </nav>
+
+          <!-- Mobile Menu Toggle -->
+          <div class="mobile-menu-toggle" id="mobileMenuToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+
+          <!-- Mobile Navigation -->
+          <nav class="mobile-nav" id="mobileNav">
+            <ul class="mobile-nav-list">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about-us.html">About Us</a></li>
+              <li><a href="typography.html">Programs</a></li>
+              <li><a href="contacts.html">Contact</a></li>
+              <li class="mobile-register-btn">
+                <a href="register.html">Daftar</a>
+              </li>
+            </ul>
+          </nav>
+
+          <!-- Desktop Register Button -->
+          <div class="desktop-register-btn">
+            <a href="register.html" class="register-btn">Daftar</a>
+          </div>
+        </div>
+      </header>
+
+      <!-- Hero Section -->
+      <section class="hero-section">
+        <div class="hero-content">
+          <div class="hero-text">
+            <h1 class="hero-title">Albina Preschool Pendidikan Tingkat PAUD & TKB</h1>
+            <p class="hero-subtitle">PAUD (Pendidikan Anak Usia Dini) menjadi fondasi penting untuk perkembangan anak dari segi kognitif, sosial, emosional, dan motorik serta mempersiapkan diri untuk pendidikan formal selanjutnya.</p>
+            <a href="#program-unggulan" class="hero-btn">Program Unggulan</a>
+          </div>
+          <div class="hero-image">
+            <img src="images/albina-preschool-about.png" alt="Albina Preschool">
+          </div>
+        </div>
+      </section>
+
+      <!-- Visi Misi Section -->
+      <section class="section section-lg bg-default">
+        <div class="container">
+          <div class="row row-50">
+            <div class="col-lg-6">
+              <div class="row row-50">
+                <div class="col-sm-6">
+                  <h3>VISI KAMI</h3>
+                  <p>Menjadi lembaga pendidikan prasekolah yang unggul dalam membentuk karakter Islami dan kecintaan terhadap Al-Qur'an.</p>
+                </div>
+                <div class="col-sm-6">
+                  <h3>MISI KAMI</h3>
+                  <ol>
+                    <li>Menanamkan akhlak mulia dan nilai-nilai Islam</li>
+                    <li>Membiasakan ibadah harian dan tahfizh</li>
+                    <li>Mengembangkan potensi anak melalui pembelajaran holistik</li>
+                  </ol>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Program Unggulan Section -->
+      <section class="program-section" id="program-unggulan">
+        <div class="section-title">
+          <h2>Program Unggulan Albina Preschool</h2>
+          <p>Albina Indonesia membangun habit (kebiasaan) anak agar tumbuh menjadi pribadi yang berilmu, cerdas, dan berkarakter</p>
+        </div>
+        
+        <div class="program-grid">
+          <!-- Program 1 -->
+          <div class="program-card">
+            <div class="program-icon" style="background-color: #ED1C24;">
+              <i class="fas fa-book-quran"></i>
+            </div>
+            <div class="program-content">
+              <h3>Tahfidh & Doa Harian</h3>
+              <p>Anak belajar menghafal surat dan doa dengan metode yang menyenangkan.</p>
+            </div>
+          </div>
+          
+          <!-- Program 2 -->
+          <div class="program-card">
+            <div class="program-icon" style="background-color: #F5821F;">
+              <i class="fas fa-puzzle-piece"></i>
+            </div>
+            <div class="program-content">
+              <h3>Sentra Bermain & Kreativitas</h3>
+              <p>Mengasah motorik dan imajinasi anak lewat kegiatan eksploratif dan tematik.</p>
+            </div>
+          </div>
+          
+          <!-- Program 3 -->
+          <div class="program-card">
+            <div class="program-icon" style="background-color: #00A650;">
+              <i class="fas fa-hands-helping"></i>
+            </div>
+            <div class="program-content">
+              <h3>Adab & Akhlak Islami</h3>
+              <p>Menanamkan nilai-nilai Islam dalam kebiasaan dan interaksi sehari-hari.</p>
+            </div>
+          </div>
+          
+          <!-- Program 4 -->
+          <div class="program-card">
+            <div class="program-icon" style="background-color: #7570B3;">
+              <i class="fas fa-users"></i>
+            </div>
+            <div class="program-content">
+              <h3>Parenting Class & Outing Class</h3>
+              <p>Kolaborasi orang tua dan sekolah dalam aktivitas belajar ruang.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Fasilitas Section -->
+      <section class="facility-section">
+        <div class="section-title">
+          <h2>Fasilitas Albina Preschool</h2>
+          <p>Untuk menunjang pendidikan terbaik bagi santri, kami menyiapkan fasilitas yang memadai</p>
+        </div>
+        
+        <div class="facility-grid">
+          <!-- Fasilitas 1 -->
+          <div class="facility-card">
+            <div class="facility-image">
+              <img src="images/ruang-kelas-tematik1.jpg" alt="Ruang Kelas Tematik">
+            </div>
+            <div class="facility-content">
+              <h3>Ruang Kelas Tematik</h3>
+            </div>
+          </div>
+          
+          <!-- Fasilitas 2 -->
+          <div class="facility-card">
+            <div class="facility-image">
+              <img src="images/perpustakaan-anak.jpg" alt="Perpustakaan Anak">
+            </div>
+            <div class="facility-content">
+              <h3>Perpustakaan Anak</h3>
+            </div>
+          </div>
+          
+          <!-- Fasilitas 3 -->
+          <div class="facility-card">
+            <div class="facility-image">
+              <img src="images/area-bermain-outdoor.jpg" alt="Area Bermain Outdoor">
+            </div>
+            <div class="facility-content">
+              <h3>Area Bermain Outdoor</h3>
+            </div>
+          </div>
+          
+          <!-- Fasilitas 4 -->
+          <div class="facility-card">
+            <div class="facility-image">
+              <img src="images/cctv-keamanan.jpg" alt="CCTV & Keamanan">
+            </div>
+            <div class="facility-content">
+              <h3>CCTV & Keamanan</h3>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA Section -->
+      <section class="cta-section">
+        <div class="cta-content">
+          <h2 class="cta-title">Daftarkan Anak Anda melalui PSB (Penerimaan Santri Baru) di Albina Preschool</h2>
+          <p class="cta-text">Mulai perjalanan pendidikan Islami untuk anak Anda sejak dini dengan kurikulum terpadu yang mengutamakan Al-Qur'an dan akhlak mulia.</p>
+          <a href="register.html" class="cta-btn">PSB 2025/2026</a>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="footer">
+        <div class="footer-container">
+          <div class="footer-grid">
+            <!-- Logo & About -->
+            <div class="footer-about">
+              <div class="footer-logo">
+                <img src="images/Logo Albina Indonesia Minimalis.png" alt="Albina Indonesia">
+              </div>
+              <p>Albina Indonesia membantu mewujudkan masyarakat yang lebih sejahtera melalui program-program berkelanjutan.</p>
+            </div>
+            
+            <!-- Quick Links -->
+            <div class="footer-links">
+              <h3 class="footer-title">TINGKAT SEKOLAH</h3>
+              <ul>
+                <li><a href="albina-preschool.html">Albina Preschool</a></li>
+                <li><a href="kuttab-albina.html">Kuttab Albina</a></li>
+              </ul>
+            </div>
+            
+            <!-- Contact Info -->
+            <div class="footer-contact">
+              <h3 class="footer-title">ALAMAT & KONTAK</h3>
+              <ul>
+                <li>
+                  <i class="fas fa-map-marker-alt"></i>
+                  <a href="https://maps.app.goo.gl/fgazky9LwdJTw1Us5" target="_blank">Jl Pertengahan No. 24 Cijantung, Pasar Rebo Jakarta Timur</a>
+                </li>
+                <li>
+                  <i class="fas fa-envelope"></i>
+                  <a href="mailto:Info@albinaschool.com">Info@albinaschool.com / kuttabalbina@gmail.com</a>
+                </li>
+                <li>
+                  <i class="fab fa-whatsapp"></i>
+                  <a href="https://wasap.at/NtQLjn" target="_blank">0815-1985-9825 (Ibu Maharani)</a>
+                </li>
+              </ul>
+            </div>
+            
+            <!-- Social Media -->
+            <div class="footer-social">
+              <h3 class="footer-title">FOLLOW KAMI</h3>
+              <div class="social-icons">
+                <a href="https://www.instagram.com/albinapreschool.id?igsh=dDd6cjZ0ZDdxaW1u" class="social-icon instagram" target="_blank">
+                  <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://www.instagram.com/kuttabalbina?igsh=MTVpemY3ZHF2MmcxYw==" class="social-icon instagram" target="_blank">
+                  <i class="fab fa-instagram"></i>
+                </a>
+              </div>
+              
+              <h4>Follow @albinapreschool.id</h4>
+              <h4>Follow @kuttabalbina</h4>
+            </div>
+          </div>
+          
+          <div class="footer-bottom">
+            <p>&copy; <span id="copyright-year"></span> Albina Indonesia. All Rights Reserved.</p>
+            <div class="footer-legal">
+              <a href="#">Privacy Policy</a>
+              <a href="#">Terms of Service</a>
+              <a href="https://awandesign.id" target="_blank">Site by Awan Design</a>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+    
+    <script>
+      // Mobile Menu Toggle Functionality
+      document.getElementById("mobileMenuToggle").addEventListener("click", function() {
+        document.querySelector(".header-container").classList.toggle("active");
+        document.getElementById("mobileNav").classList.toggle("active");
+      });
+      
+      // Set current year in copyright
+      document.getElementById("copyright-year").textContent = new Date().getFullYear();
+    </script>
+    
+    <script src="js/core.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

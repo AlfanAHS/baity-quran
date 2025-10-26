@@ -1,0 +1,610 @@
+/* baity Contact Page Styles */
+.baity-body {
+  padding-top: 70px; /* Sesuai dengan tinggi header */
+}
+
+/* Header Styles */
+.baity-custom-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background-color: #2c3e50;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  height: 70px;
+  display: flex;
+  align-items: center;
+}
+
+.baity-header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.baity-header-logo img {
+  height: auto;
+  transition: transform 0.3s ease;
+}
+
+.baity-header-logo img:hover {
+  transform: scale(1.05);
+}
+
+/* Desktop Navigation */
+.baity-desktop-nav {
+  display: flex;
+}
+
+.baity-nav-list {
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.baity-nav-link {
+  color: #ecf0f1;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 16px;
+  padding: 8px 0;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.baity-nav-link:hover {
+  color: #e74c3c;
+}
+
+.baity-nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: #e74c3c;
+  transition: width 0.3s ease;
+}
+
+.baity-nav-link:hover::after {
+  width: 100%;
+}
+
+/* Register Button */
+.baity-register-btn {
+  background-color: #e74c3c;
+  color: white;
+  padding: 8px 20px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.baity-register-btn:hover {
+  background-color: #c0392b;
+  transform: translateY(-2px);
+}
+
+/* Mobile Menu Toggle */
+.baity-mobile-menu-toggle {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 30px;
+  height: 21px;
+  cursor: pointer;
+  z-index: 1001;
+}
+
+.baity-mobile-menu-toggle span {
+  display: block;
+  height: 3px;
+  width: 100%;
+  background-color: #ecf0f1;
+  transition: all 0.3s ease;
+}
+
+/* Mobile Navigation */
+.baity-mobile-nav {
+  position: fixed;
+  top: 70px;
+  left: -100%;
+  width: 80%;
+  height: calc(100vh - 70px);
+  background-color: #2c3e50;
+  transition: left 0.3s ease;
+  padding: 20px;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+}
+
+.baity-mobile-nav.active {
+  left: 0;
+}
+
+.baity-mobile-nav-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.baity-mobile-nav-list li {
+  margin-bottom: 15px;
+}
+
+.baity-mobile-nav-list a {
+  color: #ecf0f1;
+  text-decoration: none;
+  font-size: 18px;
+  display: block;
+  padding: 10px 0;
+}
+
+.baity-mobile-register-btn {
+  margin-top: 20px;
+}
+
+.baity-mobile-register-btn a {
+  display: inline-block;
+  background-color: #e74c3c;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+/* Responsive Styles */
+@media (max-width: 992px) {
+  .baity-desktop-nav,
+  .baity-desktop-register-btn {
+    display: none;
+  }
+
+  .baity-mobile-menu-toggle {
+    display: flex;
+  }
+}
+
+/* Animation for mobile menu toggle */
+.baity-header-container.active .baity-mobile-menu-toggle span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 6px);
+}
+
+.baity-header-container.active .baity-mobile-menu-toggle span:nth-child(2) {
+  opacity: 0;
+}
+
+.baity-header-container.active .baity-mobile-menu-toggle span:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -6px);
+}
+
+/* Color Variables */
+:root {
+  --baity-skyblue-light: #e6f7ff;
+  --baity-skyblue-soft: #b3e0ff;
+  --baity-skyblue-medium: #66c2ff;
+  --baity-skyblue-dark: #3399ff;
+  --baity-skyblue-deep: #0077e6;
+}
+
+/* Contact Cards */
+.baity-contact-card {
+  background: white;
+  border-radius: 15px;
+  padding: 30px 25px;
+  box-shadow: 0 10px 30px rgba(0, 119, 230, 0.1);
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: hidden;
+  height: 100%;
+}
+
+.baity-contact-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(0, 119, 230, 0.2);
+}
+
+.baity-contact-icon {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 32px;
+  transition: all 0.3s ease;
+}
+
+.baity-contact-card:hover .baity-contact-icon {
+  transform: scale(1.1) rotate(5deg);
+}
+
+.baity-contact-content {
+  position: relative;
+  z-index: 2;
+}
+
+.baity-contact-title {
+  color: var(--baity-skyblue-deep);
+  margin-bottom: 10px;
+}
+
+.baity-contact-text {
+  color: #666;
+  margin-bottom: 15px;
+}
+
+.baity-contact-link {
+  color: var(--baity-skyblue-dark);
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.baity-contact-link:hover {
+  color: var(--baity-skyblue-deep);
+  text-decoration: underline;
+}
+
+.baity-contact-wave {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 5px;
+  background: linear-gradient(90deg, var(--baity-skyblue-soft), var(--baity-skyblue-dark));
+  transition: all 0.4s ease;
+}
+
+.baity-contact-card:hover .baity-contact-wave {
+  height: 10px;
+}
+
+/* Contact Form */
+.baity-contact-form-wrapper {
+  background: white;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 15px 40px rgba(0, 119, 230, 0.1);
+}
+
+.baity-form-title {
+  color: var(--baity-skyblue-deep);
+  margin-bottom: 15px;
+}
+
+.baity-form-subtitle {
+  color: #666;
+  margin-bottom: 30px;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.baity-floating-label {
+  position: relative;
+  margin-bottom: 25px;
+}
+
+.baity-form-control {
+  width: 100%;
+  padding: 15px 0 5px 0;
+  border: none;
+  border-bottom: 2px solid #ddd;
+  background-color: transparent;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.baity-form-control:focus {
+  border-bottom-color: var(--baity-skyblue-medium);
+}
+
+.baity-floating-label label {
+  position: absolute;
+  top: 15px;
+  left: 0;
+  color: #999;
+  transition: all 0.3s ease;
+  pointer-events: none;
+}
+
+.baity-form-control:focus + label,
+.baity-form-control:not(:placeholder-shown) + label {
+  top: -5px;
+  font-size: 12px;
+  color: var(--baity-skyblue-dark);
+}
+
+.baity-form-border {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: var(--baity-skyblue-dark);
+  transition: all 0.4s ease;
+}
+
+.baity-form-control:focus ~ .baity-form-border {
+  width: 100%;
+}
+
+/* Button */
+.baity-btn-skyblue {
+  background: var(--baity-skyblue-dark);
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 50px;
+  font-weight: 600;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.baity-btn-skyblue:hover {
+  background: var(--baity-skyblue-deep);
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0, 119, 230, 0.2);
+}
+
+.baity-btn-animate i {
+  margin-left: 10px;
+  transition: all 0.3s ease;
+}
+
+.baity-btn-animate:hover i {
+  transform: translateX(5px);
+}
+
+.baity-btn-outline-skyblue {
+  border: 2px solid var(--baity-skyblue-dark);
+  color: var(--baity-skyblue-dark);
+  background: transparent;
+  padding: 8px 20px;
+  border-radius: 50px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.baity-btn-outline-skyblue:hover {
+  background: var(--baity-skyblue-dark);
+  color: white;
+}
+
+/* Map Section */
+.baity-map-container {
+  position: relative;
+}
+
+.baity-map-overlay {
+  position: absolute;
+  top: 30px;
+  right: 30px;
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  max-width: 300px;
+}
+
+.baity-map-overlay h4 {
+  color: var(--baity-skyblue-deep);
+  margin-bottom: 10px;
+}
+
+/* Backgrounds */
+.baity-bg-skyblue-soft {
+  background-color: var(--baity-skyblue-light);
+}
+
+.baity-bg-skyblue-medium {
+  background-color: var(--baity-skyblue-medium);
+}
+
+.baity-bg-skyblue-dark {
+  background-color: var(--baity-skyblue-dark);
+}
+
+/* Modern Footer Styles */
+.baity-footer-modern {
+  background: linear-gradient(135deg, #2c3e50, #34495e);
+  color: #ecf0f1;
+  padding: 60px 0 30px;
+}
+
+.baity-footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 40px;
+  margin-bottom: 50px;
+}
+
+.baity-footer-brand img {
+  margin-bottom: 20px;
+}
+
+.baity-footer-text {
+  color: #bdc3c7;
+  line-height: 1.6;
+  margin-top: 15px;
+}
+
+.baity-footer-title {
+  color: #fff;
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  position: relative;
+  padding-bottom: 10px;
+}
+
+.baity-footer-title::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 50px;
+  height: 2px;
+  background: #e74c3c;
+}
+
+.baity-footer-nav li,
+.baity-footer-contact-list li {
+  margin-bottom: 12px;
+}
+
+.baity-footer-nav a,
+.baity-footer-contact-list a {
+  color: #bdc3c7;
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+
+.baity-footer-nav a:hover,
+.baity-footer-contact-list a:hover {
+  color: #e74c3c;
+  transform: translateX(5px);
+}
+
+.baity-footer-contact-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.baity-footer-contact-list li::before {
+  font-family: "Font Awesome 5 Free";
+  font-weight: 900;
+  color: #e74c3c;
+}
+
+.baity-address::before {
+  content: "\f3c5";
+}
+
+.baity-phone::before {
+  content: "\f095";
+}
+
+.baity-email::before {
+  content: "\f0e0";
+}
+
+.baity-social-buttons {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.baity-social-button {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.baity-facebook {
+  background: #3b5998;
+}
+.baity-instagram {
+  background: #e4405f;
+}
+.baity-youtube {
+  background: #cd201f;
+}
+.baity-linkedin {
+  background: #0077b5;
+}
+
+.baity-social-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.baity-newsletter-form {
+  display: flex;
+  margin-top: 15px;
+}
+
+.baity-newsletter-form input {
+  flex: 1;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 4px 0 0 4px;
+}
+
+.baity-newsletter-form button {
+  background: #e74c3c;
+  color: white;
+  border: none;
+  padding: 0 15px;
+  border-radius: 0 4px 4px 0;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.baity-newsletter-form button:hover {
+  background: #c0392b;
+}
+
+.baity-footer-copyright {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.baity-footer-copyright p {
+  color: #bdc3c7;
+  margin: 0;
+}
+
+.baity-footer-legal a {
+  color: #bdc3c7;
+  margin-left: 20px;
+  transition: color 0.3s ease;
+}
+
+.baity-footer-legal a:hover {
+  color: #e74c3c;
+  text-decoration: none;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .baity-footer-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .baity-footer-copyright {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
+
+  .baity-footer-legal a {
+    margin: 0 10px;
+  }
+}
